@@ -2,9 +2,9 @@ name: Daily Check-in
 
 on:
   schedule:
-    # 每天 UTC 00:00（北京时间 08:00）自动运行
+    # Run every day at 00:00 UTC (08:00 Beijing time)
     - cron: '0 0 * * *'
-  # 支持在 Actions 页面手动触发，方便测试
+  # Allow manual trigger from the Actions tab for testing
   workflow_dispatch:
 
 permissions:
@@ -24,14 +24,18 @@ jobs:
       - name: Write daily check-in record
         run: python3 scripts/checkin.py
 
+      - name: Fetch Google News RSS
+        continue-on-error: true
+        run: python3 scripts/fetch_news.py
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet && git diff --cached --quiet; then
-            echo "没有需要提交的变化"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
             exit 0
           fi
-          git add -A
-          git commit -m "chore: daily check-in $(date -u +%Y-%m-%d)"
+          git commit -m "chore: daily update $(date -u +%Y-%m-%d)"
           git push

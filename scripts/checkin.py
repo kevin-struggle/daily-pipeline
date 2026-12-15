@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""每日打卡脚本：追加当天打卡记录，并刷新 README 中的统计信息。"""
+"""Daily check-in script: append today's record and refresh the stats in README."""
 from __future__ import annotations
 
 import re
@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LOG_FILE = ROOT / "activity.log"
 README = ROOT / "README.md"
-TZ = timezone(timedelta(hours=8))  # 北京时间
+TZ = timezone(timedelta(hours=8))  # Beijing time
 
 
 def main() -> None:
@@ -20,17 +20,17 @@ def main() -> None:
     dates = re.findall(r"^(\d{4}-\d{2}-\d{2})", existing, flags=re.M)
 
     if today in dates:
-        print(f"今天（{today}）已经打过卡，只刷新统计。")
+        print(f"Already checked in today ({today}), refreshing stats only.")
     else:
-        line = f"{today} {now:%H:%M:%S} | 每日打卡\n"
+        line = f"{today} {now:%H:%M:%S} | daily check-in\n"
         with LOG_FILE.open("a", encoding="utf-8") as f:
             f.write(line)
-        print(f"打卡成功：{line.strip()}")
+        print(f"Check-in recorded: {line.strip()}")
 
     days = sorted(set(dates) | {today})
     day_set = set(days)
 
-    # 计算连续打卡天数（从今天往前数）
+    # Count the current streak backwards starting from today
     streak = 0
     cursor = datetime.strptime(today, "%Y-%m-%d").date()
     while cursor.strftime("%Y-%m-%d") in day_set:
@@ -39,9 +39,9 @@ def main() -> None:
 
     stats = "\n".join(
         [
-            f"- 累计打卡：**{len(days)}** 天",
-            f"- 连续打卡：**{streak}** 天",
-            f"- 最近一次运行：`{now:%Y-%m-%d %H:%M:%S}`（UTC+8）",
+            f"- Total check-ins: **{len(days)}** days",
+            f"- Current streak: **{streak}** days",
+            f"- Last run: `{now:%Y-%m-%d %H:%M:%S}` (UTC+8)",
         ]
     )
 
@@ -55,9 +55,9 @@ def main() -> None:
         )
         if new_text != text:
             README.write_text(new_text, encoding="utf-8")
-            print("README 统计已刷新。")
+            print("README stats refreshed.")
     else:
-        print("未找到 README.md，跳过统计刷新。")
+        print("README.md not found, skipping stats update.")
 
 
 if __name__ == "__main__":

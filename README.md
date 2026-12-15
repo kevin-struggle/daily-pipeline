@@ -1,24 +1,33 @@
 # daily-pipeline
 
-每日自动打卡流水线：每天由 GitHub Actions 定时自动追加一条打卡记录并提交到仓库。
+A daily automation pipeline: GitHub Actions runs once a day to append a check-in record, fetch top stories from Google News RSS, and commit the results back to this repository.
 
-## 工作方式
+## How it works
 
-- **定时触发**：每天 UTC 00:00（北京时间 08:00），配置见 [`.github/workflows/daily-checkin.yml`](.github/workflows/daily-checkin.yml)
-- **手动触发**：在仓库的 Actions 页面选择 `Daily Check-in` → `Run workflow`
-- **执行逻辑**：运行 `python3 scripts/checkin.py`，把当天日期追加到 [`activity.log`](activity.log)，并刷新下方统计；随后由 workflow 自动 commit & push
-- **防重复**：同一天多次运行只会刷新统计，不会重复写入打卡记录
+- **Schedule**: every day at 00:00 UTC (08:00 Beijing time), configured in [`.github/workflows/daily-checkin.yml`](.github/workflows/daily-checkin.yml)
+- **Manual trigger**: go to the Actions tab, select `Daily Check-in` → `Run workflow`
+- **Check-in**: runs `python3 scripts/checkin.py`, appends today's date to [`activity.log`](activity.log) and refreshes the stats below
+- **News**: runs `python3 scripts/fetch_news.py`, fetches headlines from [Google News RSS](https://news.google.com/rss?hl=zh-CN&gl=CN&ceid=CN:zh-Hans), writes them to [`news/latest.md`](news/latest.md) and `news/YYYY-MM-DD.md`, and refreshes the "Today's News" section below
+- **Auto commit**: after all steps, the workflow commits and pushes the changes
+- **Idempotent**: running multiple times on the same day only refreshes stats and news, without duplicating the check-in record
 
-## 打卡统计
+## Stats
 
 <!-- STATS:START -->
-- 累计打卡：**1** 天
-- 连续打卡：**1** 天
-- 最近一次运行：`2026-12-15 08:59:10`（UTC+8）
+- Total check-ins: **1** days
+- Current streak: **1** days
+- Last run: `2026-12-15 08:59:10` (UTC+8)
 <!-- STATS:END -->
 
-## 本地运行
+## Today's News
+
+<!-- NEWS:START -->
+Not run yet
+<!-- NEWS:END -->
+
+## Run locally
 
 ```bash
 python scripts/checkin.py
+python scripts/fetch_news.py
 ```
