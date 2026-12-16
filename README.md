@@ -14,21 +14,21 @@ A daily automation pipeline: GitHub Actions runs once a day to append a check-in
 ## Stats
 
 <!-- STATS:START -->
-- Total check-ins: **1** days
-- Current streak: **1** days
-- Last run: `2026-12-15 09:04:46` (UTC+8)
+- Total check-ins: **2** days
+- Current streak: **2** days
+- Last run: `2026-12-16 18:38:39` (UTC+8)
 <!-- STATS:END -->
 
 ## Today's News
 
 <!-- NEWS:START -->
-Last updated: `2026-12-15 09:04` (UTC+8), full list in [`news/latest.md`](news/latest.md).
+Last updated: `2026-12-16 18:38` (UTC+8), full list in [`news/latest.md`](news/latest.md).
 
-1. [习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） - 求是](https://news.google.com/rss/articles/CBMifEFVX3lxTE1uQkNNVjlJRmdmaHQ5OHRRS0dzdHYwUlJuYmk0MDA2TkVuS2xScUhXYjB5NHhEaEh1SjJ0bDhhcU1yRmhONXd6R3lTOEd0YzF0V2x3TVZXMVRnVERLQTBjcFVhYTgzTmZVLVYzOWUwYWNSTHJHY1ZDQnUwcjE?oc=5)
-2. [解放军和武警部队官兵、民兵紧急投入抗震救灾 - 中华人民共和国国防部](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1TDBwSXYzRFNPSjE5bnIyUkpaeU8yZDRuR1dSZ2JRdnlrcVJVc2tOclY2cURwM29pVVdFTmpMRGJkTm1VN3NhSWh3WTBLeVRUVklxdm1YeHg?oc=5)
-3. [习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩 - 人民网](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Qd0F0RHNoXzJuVlNqV3hZeHVNaWxXamlROUQweHJ5NEZtYzJLQjZmYTR4SFY1VFFjTktVUXpUOGZfM192ejZaT0g5TFY1UHpQdkNqRXBlaUtoNk9SXzNPS0YweURuWFZWMGFoY0podw?oc=5)
-4. [帧藏盛会，回顾第十六届中国航展 - 中国科技网](https://news.google.com/rss/articles/CBMicEFVX3lxTFBZQlhFM1BwR0VUb0k5ZzZRQmx5VF9QaW5LdGVUa2t4cFBpYzZnLUNhWVBrdmNaZEFtUmxVclFDbkhPV1o5bllnRElMM01jNkhvQmtFODRxZFplQzNEblhTZ09XQXJkYWpTcGh6RXY2aHE?oc=5)
-5. [谢春涛：持之以恒推进全面从严治党是全党的共同政治责任 - 新华网](https://news.google.com/rss/articles/CBMigwFBVV95cUxPLXBMWU1ZdFlsQVU0SnB3UXRYV3VvRkN4Nl9ZdzVkMjk3T2xwRXYzOHUzbmJvbUF5Q0F0LUFrYnFzc19xSExHdi1fYUY1ZlE4Nk44Z29JNEdsNlZ6MGYwVUNOSVlOVEJPdzBrb3hIbFVLVGxKYmJfRU5WVWhiTmszS1plbw?oc=5)
+1. [时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方 - 中国日报网](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uSDBPaXA3OUZua1VFbTBfc2hTbnZWRU1SLVdDS2FPTURtNGthQlNjcW5QbGg1N3pTRkw0aVJCQm9ocWwtMFpLTUFiSUMtTDBzOUNvZ2lDUC1nZ3Ftc3VYdElxS1VqTWhxb2F0VnYyX1czNnF2aGdoWmxyMTI?oc=5)
+2. [习近平出席美国总统特朗普举行的晚宴 - 新华网](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzNG0ya2tQaExhX1lYcHVVcXRaWDRDYzVKQlI1UnBUeENFajhGQmx5c0NiVjRVNzAzYUh2elV4Rml5emVtcVdQQmx1YU84MTJONHY2LThzZm1mWVZ1NDJ2dllzRVBkT28zNjdwOHhHTExncHdnVFJQN0RBQlJfZDQ?oc=5)
+3. [高市G20被冷落和受宠都是以偏概全 日本外交的惨痛教训 - 中华军事](https://news.google.com/rss/articles/CBMicEFVX3lxTE10ZE5OUTh5V0VoWElCanRMREtFZEVhVXJLaHpzOXF2WElFdmtvOWFRZHJEdmZoRTlBLXpfVVlldDN3eExYazlSNUhfX0FGMVlmS1ltWHRhYTN1bEY4VExLajNJVnA2ZGN6T1M0bjFieXI?oc=5)
+4. [特朗普：普京和谈意愿比泽连斯基强烈 - 中财网](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FTGNZVEpLM2RZZWNNUkRkay14RmFGdGVXcXlabVVYN0tyempVNTN2eFJaY3NpR2E4b1NGZEJVTEJFVlpXQmk1djJJSkNDVHlVNHRzTlpR?oc=5)
+5. [中国红十字会总会向甘肃地震灾区追加调拨救灾物资 派出救援队伍 - 经济观察网](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ybXAtaHNaU09wZTFnel9KNVdRZHVnX1g1MG1CS0JpM3dPUGlxZkhwT2wyRWZHMkhyWnJtV2JJdjN3TWY3VC1JcTQxMkEtSGN6Wk5VSjd3ZHE?oc=5)
 <!-- NEWS:END -->
 
 ## Run locally
