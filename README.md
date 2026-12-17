@@ -14,21 +14,21 @@ A daily automation pipeline: GitHub Actions runs once a day to append a check-in
 ## Stats
 
 <!-- STATS:START -->
-- Total check-ins: **2** days
-- Current streak: **2** days
-- Last run: `2026-12-16 18:38:39` (UTC+8)
+- Total check-ins: **3** days
+- Current streak: **3** days
+- Last run: `2026-12-17 11:58:19` (UTC+8)
 <!-- STATS:END -->
 
 ## Today's News
 
 <!-- NEWS:START -->
-Last updated: `2026-12-16 18:38` (UTC+8), full list in [`news/latest.md`](news/latest.md).
+Last updated: `2026-12-17 11:58` (UTC+8), full list in [`news/latest.md`](news/latest.md).
 
-1. [时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方 - 中国日报网](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uSDBPaXA3OUZua1VFbTBfc2hTbnZWRU1SLVdDS2FPTURtNGthQlNjcW5QbGg1N3pTRkw0aVJCQm9ocWwtMFpLTUFiSUMtTDBzOUNvZ2lDUC1nZ3Ftc3VYdElxS1VqTWhxb2F0VnYyX1czNnF2aGdoWmxyMTI?oc=5)
-2. [习近平出席美国总统特朗普举行的晚宴 - 新华网](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzNG0ya2tQaExhX1lYcHVVcXRaWDRDYzVKQlI1UnBUeENFajhGQmx5c0NiVjRVNzAzYUh2elV4Rml5emVtcVdQQmx1YU84MTJONHY2LThzZm1mWVZ1NDJ2dllzRVBkT28zNjdwOHhHTExncHdnVFJQN0RBQlJfZDQ?oc=5)
-3. [高市G20被冷落和受宠都是以偏概全 日本外交的惨痛教训 - 中华军事](https://news.google.com/rss/articles/CBMicEFVX3lxTE10ZE5OUTh5V0VoWElCanRMREtFZEVhVXJLaHpzOXF2WElFdmtvOWFRZHJEdmZoRTlBLXpfVVlldDN3eExYazlSNUhfX0FGMVlmS1ltWHRhYTN1bEY4VExLajNJVnA2ZGN6T1M0bjFieXI?oc=5)
-4. [特朗普：普京和谈意愿比泽连斯基强烈 - 中财网](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FTGNZVEpLM2RZZWNNUkRkay14RmFGdGVXcXlabVVYN0tyempVNTN2eFJaY3NpR2E4b1NGZEJVTEJFVlpXQmk1djJJSkNDVHlVNHRzTlpR?oc=5)
-5. [中国红十字会总会向甘肃地震灾区追加调拨救灾物资 派出救援队伍 - 经济观察网](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ybXAtaHNaU09wZTFnel9KNVdRZHVnX1g1MG1CS0JpM3dPUGlxZkhwT2wyRWZHMkhyWnJtV2JJdjN3TWY3VC1JcTQxMkEtSGN6Wk5VSjd3ZHE?oc=5)
+1. [北京对“习特会”高度评价，但现实情况更为复杂 - 纽约时报中文网](https://news.google.com/rss/articles/CBMickFVX3lxTFBhY3JiU0M0Z0xCT3prLUxtVUdjN1hVdnlQMjM5aFdlVTBWSDAwaHoyOC1VaFVGVDc5cmduel84dzBJdW81NXA5bzFrQkg2Q185NGJHVlVLcnNMZUM0NlMxVkd2V1kzY0pORU9aQ3hNT1ladw?oc=5)
+2. [习近平继续出席二十国集团领导人第二十一次峰会 - 国家体育总局](https://news.google.com/rss/articles/CBMiZEFVX3lxTE56SFh6bjBRLTIxQl9ZQkZlUzloSGVxTE5waTI2Z0dTX21IdnhNS2Y3aXJ3QXpvSjYxU0VabjFMNlFNS3gyRklmTHdrZlVNTjdmSjd0Tjh1MVVab0szb012T2xPNGo?oc=5)
+3. [三部门向甘肃增调1000套救灾板房 - 新浪财经_金融信息服务商](https://news.google.com/rss/articles/CBMickFVX3lxTE5UbEt4SDlkMlc1MVhJblJIZEtaLTRsdV9GTHNrVld6QnV3WmdRbDJKR3FZS2tsUXVaUDZ1YV82cjJ4a3FneDM1WFdISXBoU0pjQ3BxWkVTSl84WVRBc0s4d3k3czdLb1pGS3JFbU1iQWpTdw?oc=5)
+4. [2026中国新媒体大会综述：潮领变革 媒启新篇 - 潮新闻客户端](https://news.google.com/rss/articles/CBMingFBVV95cUxQVGlZSEM5ODdnSEdLWmlmSlN3R3g2SEF2bkpHa2VpUW94MWVGTVVzRWxsQzAxYUdRMGZzWFFndi1RVGIta24wNFhOTVR6UnJ4QnZWbG1XSEIxbmRaeWdyME9ubTlwTDdxZlJ1TndqTFBkM3Z1NllfWkx5emprTUVNNExjOFRLMFZ4LWl5ckhyODBCVEJ6dDc5ek9ySWFNdw?oc=5)
+5. [火箭为什么要换地方发射 海上发射优势多 - 中华军事](https://news.google.com/rss/articles/CBMicEFVX3lxTE55aUVtRFJsT3lGQm1KMGJSY3ZVY28xejVucHZKMno5NmRvZkJSSVNsaDJyNlp5a1haT29tbURoT21SYmRyNEp6MWJ3Ym51YjdwSkh1NzFjblVsOTFHQ0ZQbzZ0RUtTMlFCTnZCZFpac0c?oc=5)
 <!-- NEWS:END -->
 
 ## Run locally
