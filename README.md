@@ -14,21 +14,21 @@ A daily automation pipeline: GitHub Actions runs once a day to append a check-in
 ## Stats
 
 <!-- STATS:START -->
-- Total check-ins: **3** days
-- Current streak: **3** days
-- Last run: `2026-12-17 11:58:19` (UTC+8)
+- Total check-ins: **4** days
+- Current streak: **4** days
+- Last run: `2026-12-18 11:19:38` (UTC+8)
 <!-- STATS:END -->
 
 ## Today's News
 
 <!-- NEWS:START -->
-Last updated: `2026-12-17 11:58` (UTC+8), full list in [`news/latest.md`](news/latest.md).
+Last updated: `2026-12-18 11:19` (UTC+8), full list in [`news/latest.md`](news/latest.md).
 
-1. [北京对“习特会”高度评价，但现实情况更为复杂 - 纽约时报中文网](https://news.google.com/rss/articles/CBMickFVX3lxTFBhY3JiU0M0Z0xCT3prLUxtVUdjN1hVdnlQMjM5aFdlVTBWSDAwaHoyOC1VaFVGVDc5cmduel84dzBJdW81NXA5bzFrQkg2Q185NGJHVlVLcnNMZUM0NlMxVkd2V1kzY0pORU9aQ3hNT1ladw?oc=5)
-2. [习近平继续出席二十国集团领导人第二十一次峰会 - 国家体育总局](https://news.google.com/rss/articles/CBMiZEFVX3lxTE56SFh6bjBRLTIxQl9ZQkZlUzloSGVxTE5waTI2Z0dTX21IdnhNS2Y3aXJ3QXpvSjYxU0VabjFMNlFNS3gyRklmTHdrZlVNTjdmSjd0Tjh1MVVab0szb012T2xPNGo?oc=5)
-3. [三部门向甘肃增调1000套救灾板房 - 新浪财经_金融信息服务商](https://news.google.com/rss/articles/CBMickFVX3lxTE5UbEt4SDlkMlc1MVhJblJIZEtaLTRsdV9GTHNrVld6QnV3WmdRbDJKR3FZS2tsUXVaUDZ1YV82cjJ4a3FneDM1WFdISXBoU0pjQ3BxWkVTSl84WVRBc0s4d3k3czdLb1pGS3JFbU1iQWpTdw?oc=5)
-4. [2026中国新媒体大会综述：潮领变革 媒启新篇 - 潮新闻客户端](https://news.google.com/rss/articles/CBMingFBVV95cUxQVGlZSEM5ODdnSEdLWmlmSlN3R3g2SEF2bkpHa2VpUW94MWVGTVVzRWxsQzAxYUdRMGZzWFFndi1RVGIta24wNFhOTVR6UnJ4QnZWbG1XSEIxbmRaeWdyME9ubTlwTDdxZlJ1TndqTFBkM3Z1NllfWkx5emprTUVNNExjOFRLMFZ4LWl5ckhyODBCVEJ6dDc5ek9ySWFNdw?oc=5)
-5. [火箭为什么要换地方发射 海上发射优势多 - 中华军事](https://news.google.com/rss/articles/CBMicEFVX3lxTE55aUVtRFJsT3lGQm1KMGJSY3ZVY28xejVucHZKMno5NmRvZkJSSVNsaDJyNlp5a1haT29tbURoT21SYmRyNEp6MWJ3Ym51YjdwSkh1NzFjblVsOTFHQ0ZQbzZ0RUtTMlFCTnZCZFpac0c?oc=5)
+1. [共商全球治理 共谋发展合作 - 中国共产党新闻网](https://news.google.com/rss/articles/CBMiakFVX3lxTE4walBNYkhnU2U5WlBFZEx0NFZZZWFrQVdXQlFIWEptRVVYcGJzTjBvSHVNQXFMdkNoOVBlTnRpano0UF82ZldxMXo1X3JPRDY3NDc3M2tGcEpVdzBHazBoc2hqV3E3U05xSGc?oc=5)
+2. [甘肃会宁5.8级地震烈度图发布 地震最高烈度为Ⅷ度 - 中国科技网](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UbnRnX0hkM3I1Q2hnRUJiOEk3ZUVkeGF5Umc3dUtVdEpycC1LMEg0V2phMGx0X3VyOTJPRkVjQzRhNXVrOVVnQ3JmVXh6em8wd0tSZjk0cnZSTDRocGNTdk1Ia3JYVFlyYUFPYkdxRzA?oc=5)
+3. [沃野千里产业兴 - 求是](https://news.google.com/rss/articles/CBMifEFVX3lxTFA5ODJ4MWIwWWpLYUxPOTI3R082QVBHVEN3dE81ZXhGVEp5SWg3VXBON1dlVzJMaEZYZEEwelBHYjc4SkVpbXR6TTlUaFVkeDA2TjhTQ2s1MHBHYjlDVlFTdi1lQTR1bVIzWmlQQUFFb1UzeWZrNHFqbmFkQjY?oc=5)
+4. [中方谴责以军炮击致联合国维和人员死亡 - 新华网](https://news.google.com/rss/articles/CBMif0FVX3lxTE10a1I0dncxSHNoTEhNSjlSTHV6ZE9fXzhGSV85MmxZd3RKR2V6TlhZQkU5VXM2dnkwQzRjNTlUTmFubU1RdUU1S2dZVFVMTlYyNldMNmJ3T1MweWhtS1htOWVJV0FXdlAzU0xVS1JVU19DLXNTNDhkZWNXeHhEMDQ?oc=5)
+5. [东南大学师生热议习近平总书记对高校思想政治工作作出的重要指示精神 - 东大新闻网](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OZU5wNUNiOWphRWwzNzFzbFFZTzVzOEROR3d4a09oNlM0NkVCTEJPMWZJdFNuZWlyVUdwUC1VNm9JQ1RwTFB5eG9kWVVRVUJ1dVFxS1VRWnhxTGJSQTZmSXk1VlRGMjQ?oc=5)
 <!-- NEWS:END -->
 
 ## Run locally
