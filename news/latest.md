@@ -1,22 +1,22 @@
-# Google News Daily (2026-12-19)
+# Google News Daily (2026-12-20)
 
-1. [中央农村工作会议在京召开 - 中国共产党新闻网](https://news.google.com/rss/articles/CBMiakFVX3lxTFBUTkNWdlByYzIzNUI0UVY3TmxzeVJDWkdXQWFTU0d2b0hrdUs4TzM5V1ByRGxtZ0RqellwYl9zWlA0ZkREVnN1d1hIdFNlQ0Roaml2c0lJTkxPdTVadkRWcUNsdXNwUkIzcGc?oc=5)
-   - 中国共产党新闻网 · 12-19 06:11
-2. [习近平主席出席二十国集团领导人迈阿密峰会纪实 - 新华网](https://news.google.com/rss/articles/CBMif0FVX3lxTE9jdTB4bXNrVWVsaklEMFVqMGc0WjhWQ0pmMVFtQjZVZ2F4RkdfU1NZLUlJa244TWNCUkNxTE1Ocjh0TVJvR3V1elVxeGpsVDNiOVlQeU5ILVk4WTRPSGR2NlNWLWlfSHRtY2IyQjZnQUhRN3U3OE1qa08zNEExQ2M?oc=5)
-   - 新华网 · 12-19 02:19
-3. [封关一年，海南国际旅游消费中心建设加速推进 - 中国日报网](https://news.google.com/rss/articles/CBMifEFVX3lxTFBCNVd6MWE1QW1EdEtfWjFjOERfRFhncV94Rm1KZDN1THN4amQ3UzlvMk5KNmJSRE9QLW5xLTJxTDhKblJWdm1seWd1ZHdGNzU2RGlhNjVndUtnOGVxVkRtNGhKN3JzUUh4aFo3R0FWaUE2amk0RTMxOW1CMkM?oc=5)
-   - 中国日报网 · 12-18 22:24
-4. [2027年总台春晚主题、主标识发布 - 中国经济网](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CYnBqNE1RYWZ1aDhtRzY5bEJJeENLYXI4elJpNF9wanVmai1CNEt2eFZyeGNxa2dNMUxoVEoxVlRPQWtXV3ZwaDFRTC1SXzhkNlZhaVkzQktMLVJKN0t6SnBqVDNIUjQ0dTZsdWI2cw?oc=5)
-   - 中国经济网 · 12-19 04:31
-5. [甘肃会宁地震灾后重建：一本连环画讲清避险常识 过渡安置板房稳住人心 - 中国之声](https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZcEU0YU4wZ0ZVcjlxZW41bFFuUHV6NFpDaWo4Vm5Ka084RGU4SkJyel8yRFJCN0ZqU0FBNFFiMXZWY3VDeHBxYTVhZ1BmekJ0ZmlTVHBlaUEyN2RxQnd6TEh3X3RaOS1LZVA5UA?oc=5)
-   - 中国之声 · 12-19 10:38
-6. [视频丨南方多地遭遇低温雨雪冰冻天气，中东部将再迎较强冷空气 - 京报网](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fNjYyc09LTTZLUjR4eU5UTFE5dkMyWWlJUjhjWFRSUm10dnVKQUI1XzM2WjdjMTg3Vm9rWWJSLWpOb0JTSEltMEtDbndXaVdPd2VIV0xObGxSUGdpb1E?oc=5)
-   - 京报网 · 12-19 08:41
-7. [我国成功发射遥感五十号05星 - 新华网](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MMU9pOFRSUWZqelQ2b19iTERxc1hHbnJ1OTR1ZTN1QWpHcGRmeGJnRUstbEo0U0ZvcnZRVkRlNkRqOHZDQlRTQVROY0FwTlU3S2tmMFNuRHV1dzZfNUswT3BGMTIzempPMGhGb1BsWnhmOE9uYjQ2bEM4RE92eDg?oc=5)
-   - 新华网 · 12-19 01:46
-8. [中央气象台继续发布冰冻黄警！湖南南部、福建西北部等地有冻雨或冰粒 - 北京日报](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWVJxY0RWbzNGVWNLNmtNRFNDMVBuajF5Y3NIQ1F3QlpKd2pfc2tqMkcyUGtrQnoydXp5aVF3NTZWVDdLN1gxZFB6RHVOSklmUE9RcXFkWWpsSVhVcXFTR1IwNXh2NmlyWHZIeEd4SnpkLUlMTFc4T0FxS3pLcWpVLQ?oc=5)
-   - 北京日报 · 12-19 10:23
-9. [应对低温雨雪冰冻天气 湖南出动5.5万人次除冰抢险 - 湖南省人民政府](https://news.google.com/rss/articles/CBMie0FVX3lxTFBObUlqSXppNjBLTDdQelJ5ZmNqVE91WDBiUmxYbHhfRmxCWnRQTThhUk8zdVhNc0tnclhiM01LeUlFY0MyaUI1SWIyX3ZYTWtxV2hrYjZJMGo3ZEt0Z19aQmlvU0NBU3ROaWV6ZTR3ZzRueXduQVNoM1BxNA?oc=5)
-   - 湖南省人民政府 · 12-19 07:03
-10. [2026年12月19日06时海洋天气公报 - 中华人民共和国交通运输部](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQzVWTFYwaWp6SEZVZXJtOFBiM3lnR0ZaMjhIWHFGdHF1QXpwT0R6VC15MDFRY1hiTkRUWmV1eGF2UmlEa1FtQW4xYmhuUjRUQUNrZkVFdnlsVWZnTlN3MUJSNjNqenJhNEY2TWxjSGJOOHdjbEFMQmlheS1TRkdlRU1EWDVGSVVCX0ZhR1FB?oc=5)
-   - 中华人民共和国交通运输部 · 12-19 08:49
+1. [大国元首外交，跨山越海再谱新篇 - 人民网](https://news.google.com/rss/articles/CBMickFVX3lxTFB1WFZOSk96QnZ6bFRWS25KRmpkeEcxYjFwbnh3ODZoX2lOUW9HYUxPWkpaNDNRVXlONVczLUVZRWRyc2R0Rmo5WEZ2a2tTa3JacXJIYzZXZmZiMnZXSHR5dkFxQ0xIMWhudzdKN2RqT3NEUQ?oc=5)
+   - 人民网 · 12-19 23:18
+2. [让受灾群众温暖过冬——甘肃会宁地震安置点见闻 - 光明网](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oTU1VeG4xVV9vZFZrOXBUaEd6bmZ3eW5LSC1SX25TaDN2RjNzaVJmN3dsTlB3UzZRV0FJeVpUUFBmSXByMmxVcUFxcTRnVlhUTGJYeGUtakR1bE5BM0c3Yg?oc=5)
+   - 光明网 · 12-20 04:05
+3. [高校新增专业、安防体系加强……2027年研考哪些新变化值得关注？ - 中国新闻网](https://news.google.com/rss/articles/CBMiakFVX3lxTE03bmp3Y0tBcVd1TFEzcEZkQ0YyOV9yYjVSRVpmalVqQjA1LXN3SVhBOFBZOGg0Q0hFcU95NXZyOG5TbTY4dFhDdmtlZFFhOVpYUkxEenA3R3NhdnItU1lkWGl0aUU5N3hwLUE?oc=5)
+   - 中国新闻网 · 12-20 09:02
+4. [以实干实绩筑牢根基 推动“三农” 工作再上新台阶—— - 中国青年报](https://news.google.com/rss/articles/CBMibEFVX3lxTFBndk1sOWVZVnZKM0dsRTdUVV8xZ2lMZlNwUjVLTGhHdDUxYXVSQllnaDBSVmlhd3hoZU05MHhKX1RKN3d4UnM3QmRrZVY2RElQMUc5S3dJaWgzTFJhRG00LXF2N21sU2x5anFWMQ?oc=5)
+   - 中国青年报 · 12-20 02:24
+5. [C919首飞澳门 国产大飞机实现港澳全覆盖 - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEU1cTZWcm5xR3hDbWlPT3MxeFh6bWRKSzlnZDdiVzVoVUY3anZVZDVpaklvZHZXVDhMR2ozbHpOZHdPdG9vN3EwcE52Q1EwdThDUjYtQnV1Um01dlQzQTRGWEtoRWtabE90UndzeUgzMy1JZHRPVDYzMWlSVkRDTDYzdDIxY1Vl?oc=5)
+   - Sohu · 12-20 08:32
+6. [美情报部门声称俄军事情报机构“格鲁乌”应对塞尔维亚军工厂爆炸事件负责，俄方愤怒驳斥 - 观察者网](https://news.google.com/rss/articles/CBMic0FVX3lxTE9wYzF3bWpYVnczbXV5bVA4cllfZFdaX2hta0d0RTI5bzhqdy1kd1lYRnJDMXpUX0FjUjI5TEVIOTNFTzJSdVJlUlZQZ0t0NkpGRXlTWURXUElfYklSbnRSYURpeWV5b1R1SGs2cjFDS081NGs?oc=5)
+   - 观察者网 · 12-20 10:05
+7. [2027“@国务院 我为政府工作报告提建议”，请您来留言 - 新华网](https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3d4SGVqNE8waUpFaU8tcjJzSHVnRUZpY3NRbENEZTB2S2ljQUNXUU43eWFDZmhLVzFZN2d3b2drYVVxZS16bzEtbEVZWkUzWVdXQTFlZC11NWtiREtUN0dLYlpiamdqeFVqOS1sUDlyVUhsQ2JsbTV1RDFET2RzV0JvNA?oc=5)
+   - 新华网 · 12-20 09:17
+8. [闻雪而动 向冰而行——湖南全力防范应对低温雨雪冰冻天气 - 湖南省人民政府](https://news.google.com/rss/articles/CBMie0FVX3lxTFBkVDl6RS1odXh2QjZyQXVaN0pJVjhidG5QN0pQblR4UndQeGlVZ0pZUWVuZEl1VmdNSG1ONloxTS05MHNFVnRSaEY1a2lwOTg2RWZIUmVDYlF6TmxueFZhalZYdHBleUJxVHhkenlsWjc0Q0VnTmZ5bTFRMA?oc=5)
+   - 湖南省人民政府 · 12-20 07:14
+9. [寒潮携雪至，杭州田间忙“御寒” - 杭州网](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHJGVUcwdGtUbXlsZTVlSGVmR01ncW5pN21EeXh3R3cwSzVlOW5oa1NNYnhiOXFXZWRhYWJfQlR0ZFhmRFFabzFWOGJoMnAxOVNsd21hYk1FckVSMDBlaDdoV1ZZWElja2FLNEhPS0VPa19rSHNkckUydXo1Vk9yQ1BqeGY?oc=5)
+   - 杭州网 · 12-20 07:06
+10. [许昆林当选中共辽宁省委书记 - 人民网](https://news.google.com/rss/articles/CBMickFVX3lxTE11VFotSjJGUl82RVRJSlRhVjd5R2w3amF5d3hhYVAzOUMzTmhVc01ObUp4SlJQTGNwU0dHQjMwOHZYMUhxekY4bHFGNDd3dUJnQXlTZUxXaEdKTjdCSmxPNFJTVmVBTUVEU1I0R3JkRjRwQQ?oc=5)
+   - 人民网 · 12-19 06:12

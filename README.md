@@ -14,21 +14,21 @@ A daily automation pipeline: GitHub Actions runs once a day to append a check-in
 ## Stats
 
 <!-- STATS:START -->
-- Total check-ins: **5** days
-- Current streak: **5** days
-- Last run: `2026-12-19 11:13:29` (UTC+8)
+- Total check-ins: **6** days
+- Current streak: **6** days
+- Last run: `2026-12-20 10:55:54` (UTC+8)
 <!-- STATS:END -->
 
 ## Today's News
 
 <!-- NEWS:START -->
-Last updated: `2026-12-19 11:13` (UTC+8), full list in [`news/latest.md`](news/latest.md).
+Last updated: `2026-12-20 10:55` (UTC+8), full list in [`news/latest.md`](news/latest.md).
 
-1. [中央农村工作会议在京召开 - 中国共产党新闻网](https://news.google.com/rss/articles/CBMiakFVX3lxTFBUTkNWdlByYzIzNUI0UVY3TmxzeVJDWkdXQWFTU0d2b0hrdUs4TzM5V1ByRGxtZ0RqellwYl9zWlA0ZkREVnN1d1hIdFNlQ0Roaml2c0lJTkxPdTVadkRWcUNsdXNwUkIzcGc?oc=5)
-2. [习近平主席出席二十国集团领导人迈阿密峰会纪实 - 新华网](https://news.google.com/rss/articles/CBMif0FVX3lxTE9jdTB4bXNrVWVsaklEMFVqMGc0WjhWQ0pmMVFtQjZVZ2F4RkdfU1NZLUlJa244TWNCUkNxTE1Ocjh0TVJvR3V1elVxeGpsVDNiOVlQeU5ILVk4WTRPSGR2NlNWLWlfSHRtY2IyQjZnQUhRN3U3OE1qa08zNEExQ2M?oc=5)
-3. [封关一年，海南国际旅游消费中心建设加速推进 - 中国日报网](https://news.google.com/rss/articles/CBMifEFVX3lxTFBCNVd6MWE1QW1EdEtfWjFjOERfRFhncV94Rm1KZDN1THN4amQ3UzlvMk5KNmJSRE9QLW5xLTJxTDhKblJWdm1seWd1ZHdGNzU2RGlhNjVndUtnOGVxVkRtNGhKN3JzUUh4aFo3R0FWaUE2amk0RTMxOW1CMkM?oc=5)
-4. [2027年总台春晚主题、主标识发布 - 中国经济网](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CYnBqNE1RYWZ1aDhtRzY5bEJJeENLYXI4elJpNF9wanVmai1CNEt2eFZyeGNxa2dNMUxoVEoxVlRPQWtXV3ZwaDFRTC1SXzhkNlZhaVkzQktMLVJKN0t6SnBqVDNIUjQ0dTZsdWI2cw?oc=5)
-5. [甘肃会宁地震灾后重建：一本连环画讲清避险常识 过渡安置板房稳住人心 - 中国之声](https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZcEU0YU4wZ0ZVcjlxZW41bFFuUHV6NFpDaWo4Vm5Ka084RGU4SkJyel8yRFJCN0ZqU0FBNFFiMXZWY3VDeHBxYTVhZ1BmekJ0ZmlTVHBlaUEyN2RxQnd6TEh3X3RaOS1LZVA5UA?oc=5)
+1. [大国元首外交，跨山越海再谱新篇 - 人民网](https://news.google.com/rss/articles/CBMickFVX3lxTFB1WFZOSk96QnZ6bFRWS25KRmpkeEcxYjFwbnh3ODZoX2lOUW9HYUxPWkpaNDNRVXlONVczLUVZRWRyc2R0Rmo5WEZ2a2tTa3JacXJIYzZXZmZiMnZXSHR5dkFxQ0xIMWhudzdKN2RqT3NEUQ?oc=5)
+2. [让受灾群众温暖过冬——甘肃会宁地震安置点见闻 - 光明网](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oTU1VeG4xVV9vZFZrOXBUaEd6bmZ3eW5LSC1SX25TaDN2RjNzaVJmN3dsTlB3UzZRV0FJeVpUUFBmSXByMmxVcUFxcTRnVlhUTGJYeGUtakR1bE5BM0c3Yg?oc=5)
+3. [高校新增专业、安防体系加强……2027年研考哪些新变化值得关注？ - 中国新闻网](https://news.google.com/rss/articles/CBMiakFVX3lxTE03bmp3Y0tBcVd1TFEzcEZkQ0YyOV9yYjVSRVpmalVqQjA1LXN3SVhBOFBZOGg0Q0hFcU95NXZyOG5TbTY4dFhDdmtlZFFhOVpYUkxEenA3R3NhdnItU1lkWGl0aUU5N3hwLUE?oc=5)
+4. [以实干实绩筑牢根基 推动“三农” 工作再上新台阶—— - 中国青年报](https://news.google.com/rss/articles/CBMibEFVX3lxTFBndk1sOWVZVnZKM0dsRTdUVV8xZ2lMZlNwUjVLTGhHdDUxYXVSQllnaDBSVmlhd3hoZU05MHhKX1RKN3d4UnM3QmRrZVY2RElQMUc5S3dJaWgzTFJhRG00LXF2N21sU2x5anFWMQ?oc=5)
+5. [C919首飞澳门 国产大飞机实现港澳全覆盖 - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEU1cTZWcm5xR3hDbWlPT3MxeFh6bWRKSzlnZDdiVzVoVUY3anZVZDVpaklvZHZXVDhMR2ozbHpOZHdPdG9vN3EwcE52Q1EwdThDUjYtQnV1Um01dlQzQTRGWEtoRWtabE90UndzeUgzMy1JZHRPVDYzMWlSVkRDTDYzdDIxY1Vl?oc=5)
 <!-- NEWS:END -->
 
 ## Run locally
