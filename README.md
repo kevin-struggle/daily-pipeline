@@ -14,21 +14,21 @@ A daily automation pipeline: GitHub Actions runs once a day to append a check-in
 ## Stats
 
 <!-- STATS:START -->
-- Total check-ins: **6** days
-- Current streak: **6** days
-- Last run: `2026-12-20 10:55:54` (UTC+8)
+- Total check-ins: **7** days
+- Current streak: **7** days
+- Last run: `2026-12-21 11:15:47` (UTC+8)
 <!-- STATS:END -->
 
 ## Today's News
 
 <!-- NEWS:START -->
-Last updated: `2026-12-20 10:55` (UTC+8), full list in [`news/latest.md`](news/latest.md).
+Last updated: `2026-12-21 11:15` (UTC+8), full list in [`news/latest.md`](news/latest.md).
 
-1. [大国元首外交，跨山越海再谱新篇 - 人民网](https://news.google.com/rss/articles/CBMickFVX3lxTFB1WFZOSk96QnZ6bFRWS25KRmpkeEcxYjFwbnh3ODZoX2lOUW9HYUxPWkpaNDNRVXlONVczLUVZRWRyc2R0Rmo5WEZ2a2tTa3JacXJIYzZXZmZiMnZXSHR5dkFxQ0xIMWhudzdKN2RqT3NEUQ?oc=5)
-2. [让受灾群众温暖过冬——甘肃会宁地震安置点见闻 - 光明网](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oTU1VeG4xVV9vZFZrOXBUaEd6bmZ3eW5LSC1SX25TaDN2RjNzaVJmN3dsTlB3UzZRV0FJeVpUUFBmSXByMmxVcUFxcTRnVlhUTGJYeGUtakR1bE5BM0c3Yg?oc=5)
-3. [高校新增专业、安防体系加强……2027年研考哪些新变化值得关注？ - 中国新闻网](https://news.google.com/rss/articles/CBMiakFVX3lxTE03bmp3Y0tBcVd1TFEzcEZkQ0YyOV9yYjVSRVpmalVqQjA1LXN3SVhBOFBZOGg0Q0hFcU95NXZyOG5TbTY4dFhDdmtlZFFhOVpYUkxEenA3R3NhdnItU1lkWGl0aUU5N3hwLUE?oc=5)
-4. [以实干实绩筑牢根基 推动“三农” 工作再上新台阶—— - 中国青年报](https://news.google.com/rss/articles/CBMibEFVX3lxTFBndk1sOWVZVnZKM0dsRTdUVV8xZ2lMZlNwUjVLTGhHdDUxYXVSQllnaDBSVmlhd3hoZU05MHhKX1RKN3d4UnM3QmRrZVY2RElQMUc5S3dJaWgzTFJhRG00LXF2N21sU2x5anFWMQ?oc=5)
-5. [C919首飞澳门 国产大飞机实现港澳全覆盖 - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEU1cTZWcm5xR3hDbWlPT3MxeFh6bWRKSzlnZDdiVzVoVUY3anZVZDVpaklvZHZXVDhMR2ozbHpOZHdPdG9vN3EwcE52Q1EwdThDUjYtQnV1Um01dlQzQTRGWEtoRWtabE90UndzeUgzMy1JZHRPVDYzMWlSVkRDTDYzdDIxY1Vl?oc=5)
+1. [热解读 | G20谋发展：中国方案回应全球南方共同关切 - 中国网新闻中心](https://news.google.com/rss/articles/CBMia0FVX3lxTE0wR1Fja3dMcW1WV1lVc1FUZ2Nubk9pclIwLXYxVDhpU0xZZ1R3S3d1aWg5bWFYRWpyaV9qTHdnYmw4TFV2U2Zxak9DVm5OVVNMd2hqUXM5NUxWdWg5eFJTTEQ1WnRUa1hHOHAw?oc=5)
+2. [“让愿担当、敢担当、善担当蔚然成风”（总书记的人民情怀） - 中国共产党新闻网](https://news.google.com/rss/articles/CBMiakFVX3lxTE9sUE85RTZqd1YwSHNMd3RMQUZEMGxRRG5hSUhmRmdfWWlKanZDMnBVb1g1Q3YydFlTeFFLdWtVSkhiMWxsTGcybzBVSWhrLUhHcVFXQy1wdWpIZWlndFJiZk5BalR6U1p5Z0E?oc=5)
+3. [本周北京气温先升后降 周一至周三最高气温回升至5℃ - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rRnB0eVpkZkwyYmlaX2pURF8wTXhxbEVzX1RXejhfN0hPekFLOW02M1dOTUxLNGVKekFSY3BPd0t5TlYxdGpHdmVxRFc?oc=5)
+4. [黎巴嫩总理提议：就解除真主党武装举行全民公投 - 观察者网](https://news.google.com/rss/articles/CBMic0FVX3lxTE5Zbk5Ka3ZfMG5IdE5zV1VsY0k1c011Wm1vZG1kWHVRQkg4SHdUdERVamdKV0VTaVotbExtVHJraVk3SThacnpubTJwMGQ2cnV5NGhsb25VLUFPYS14NXQ3d1A2WF9ScVY1RVVXdms3NnZaSFU?oc=5)
+5. [文旅新探｜世遗焕彩 一园千面——颐和园保护性修缮续文脉 - 新华网](https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHB1bF9pUHlHLS1tRFFoSnQtcG5kZG81dW9NcVJBaXlicnB6bm5vUUtOMlZCNTZqOFhZSjJkeGp5SS1EVC1aWUJDdl9ZbWZZWjVKWnlYV1pfQWNyNWkzRThnRzBMLTJwMEVubXMwTGw1ejdsd3BUVl9FZUNNQ1RVVGdB?oc=5)
 <!-- NEWS:END -->
 
 ## Run locally
