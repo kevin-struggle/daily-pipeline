@@ -14,21 +14,21 @@ A daily automation pipeline: GitHub Actions runs once a day to append a check-in
 ## Stats
 
 <!-- STATS:START -->
-- Total check-ins: **7** days
-- Current streak: **7** days
-- Last run: `2026-12-21 11:15:47` (UTC+8)
+- Total check-ins: **8** days
+- Current streak: **8** days
+- Last run: `2026-12-22 12:56:34` (UTC+8)
 <!-- STATS:END -->
 
 ## Today's News
 
 <!-- NEWS:START -->
-Last updated: `2026-12-21 11:15` (UTC+8), full list in [`news/latest.md`](news/latest.md).
+Last updated: `2026-12-22 12:56` (UTC+8), full list in [`news/latest.md`](news/latest.md).
 
-1. [热解读 | G20谋发展：中国方案回应全球南方共同关切 - 中国网新闻中心](https://news.google.com/rss/articles/CBMia0FVX3lxTE0wR1Fja3dMcW1WV1lVc1FUZ2Nubk9pclIwLXYxVDhpU0xZZ1R3S3d1aWg5bWFYRWpyaV9qTHdnYmw4TFV2U2Zxak9DVm5OVVNMd2hqUXM5NUxWdWg5eFJTTEQ1WnRUa1hHOHAw?oc=5)
-2. [“让愿担当、敢担当、善担当蔚然成风”（总书记的人民情怀） - 中国共产党新闻网](https://news.google.com/rss/articles/CBMiakFVX3lxTE9sUE85RTZqd1YwSHNMd3RMQUZEMGxRRG5hSUhmRmdfWWlKanZDMnBVb1g1Q3YydFlTeFFLdWtVSkhiMWxsTGcybzBVSWhrLUhHcVFXQy1wdWpIZWlndFJiZk5BalR6U1p5Z0E?oc=5)
-3. [本周北京气温先升后降 周一至周三最高气温回升至5℃ - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rRnB0eVpkZkwyYmlaX2pURF8wTXhxbEVzX1RXejhfN0hPekFLOW02M1dOTUxLNGVKekFSY3BPd0t5TlYxdGpHdmVxRFc?oc=5)
-4. [黎巴嫩总理提议：就解除真主党武装举行全民公投 - 观察者网](https://news.google.com/rss/articles/CBMic0FVX3lxTE5Zbk5Ka3ZfMG5IdE5zV1VsY0k1c011Wm1vZG1kWHVRQkg4SHdUdERVamdKV0VTaVotbExtVHJraVk3SThacnpubTJwMGQ2cnV5NGhsb25VLUFPYS14NXQ3d1A2WF9ScVY1RVVXdms3NnZaSFU?oc=5)
-5. [文旅新探｜世遗焕彩 一园千面——颐和园保护性修缮续文脉 - 新华网](https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHB1bF9pUHlHLS1tRFFoSnQtcG5kZG81dW9NcVJBaXlicnB6bm5vUUtOMlZCNTZqOFhZSjJkeGp5SS1EVC1aWUJDdl9ZbWZZWjVKWnlYV1pfQWNyNWkzRThnRzBMLTJwMEVubXMwTGw1ejdsd3BUVl9FZUNNQ1RVVGdB?oc=5)
+1. [吕建中：“能源富足”为什么成为G20迈阿密峰会优先议程 - 搜狐网](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMGtIa09OellzeU5xbkRodDVxN3lkV2l5dDlkTEZ2WUxTVkt5emJsaGJLcmw1VkYwM3oxdTdTT0ZwbUpOQW1Md0g0SkxOTXc3NHVtQVJCN2Z6bmp2MkZNc0VMZS1uUjk5R1E1RXExZ2N1amR5Q3BhR0ZhT0p2eXAxbDZiaFhmSWdV?oc=5)
+2. [习近平听取岑浩辉述职报告 - 中国共产党新闻网](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mc1AwX0JpTjFUMTVWRDlSZzd0aHNZQ1E5N1RLRi1IWVBXV1BZLWQ2bGhtaXg1dFRNM2pGT1V0eVNzcVV6S2JkT0ZQN3Y5MXVGY0tZZG9BelUyNHZNckY0dFFxeVFtckpaYmJV?oc=5)
+3. [武切维奇被捕，武契奇召开紧急记者会：这是政治迫害 - 红歌会网](https://news.google.com/rss/articles/CBMicEFVX3lxTE9NdVIzR1dHV21zMG9GeVliWUNvVEVwTWZ6RjhGdGpEcUFnai1sUjJXWlVoczFncElrUnVmRklUaHJtajd2Z0trLVpwdV9UQ01qZi1iUUFCZGZpMDdfenJ3eHdQLUhFWE80aTRKZG1zUGo?oc=5)
+4. [今明天我国大部短暂升温 新一股寒潮明起影响我国 - 央视网](https://news.google.com/rss/articles/CBMieEFVX3lxTE92Q203RW03SE16UjVYdVJiSmNobTNzdHRFdzZncnhTX1ZlcUF5dHZib2F6QkczNEZkMzFLVWRnX0V4ZjVFcm5Ndlh4bVh2THZsLUFkSjdiQms3bU5WcldDNkg5NE90azU0THBmUGxfNnBsQS1wM25ROA?oc=5)
+5. [上海网约车新规首日合规司机日入破千 出租车生意好转 - 中华网](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xVTRDM2JKNGk3UzVHMmdnVTZ3ZTFUeVp1SXotVDZ2Z2RXMlc5RTVDWmcxYlFxdUJ4VHBSZ2xqV1NGUkU1bl9QZzRVa3FkcFdwSEw4WGc2QnBES3hiN2JCaEU2TDlPNFZCZC1VM2NBbkw?oc=5)
 <!-- NEWS:END -->
 
 ## Run locally

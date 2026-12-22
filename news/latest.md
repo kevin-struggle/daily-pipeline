@@ -1,22 +1,22 @@
-# Google News Daily (2026-12-21)
+# Google News Daily (2026-12-22)
 
-1. [热解读 | G20谋发展：中国方案回应全球南方共同关切 - 中国网新闻中心](https://news.google.com/rss/articles/CBMia0FVX3lxTE0wR1Fja3dMcW1WV1lVc1FUZ2Nubk9pclIwLXYxVDhpU0xZZ1R3S3d1aWg5bWFYRWpyaV9qTHdnYmw4TFV2U2Zxak9DVm5OVVNMd2hqUXM5NUxWdWg5eFJTTEQ1WnRUa1hHOHAw?oc=5)
-   - 中国网新闻中心 · 12-20 20:07
-2. [“让愿担当、敢担当、善担当蔚然成风”（总书记的人民情怀） - 中国共产党新闻网](https://news.google.com/rss/articles/CBMiakFVX3lxTE9sUE85RTZqd1YwSHNMd3RMQUZEMGxRRG5hSUhmRmdfWWlKanZDMnBVb1g1Q3YydFlTeFFLdWtVSkhiMWxsTGcybzBVSWhrLUhHcVFXQy1wdWpIZWlndFJiZk5BalR6U1p5Z0E?oc=5)
-   - 中国共产党新闻网 · 12-21 08:52
-3. [本周北京气温先升后降 周一至周三最高气温回升至5℃ - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rRnB0eVpkZkwyYmlaX2pURF8wTXhxbEVzX1RXejhfN0hPekFLOW02M1dOTUxLNGVKekFSY3BPd0t5TlYxdGpHdmVxRFc?oc=5)
-   - 凤凰网 · 12-21 07:15
-4. [黎巴嫩总理提议：就解除真主党武装举行全民公投 - 观察者网](https://news.google.com/rss/articles/CBMic0FVX3lxTE5Zbk5Ka3ZfMG5IdE5zV1VsY0k1c011Wm1vZG1kWHVRQkg4SHdUdERVamdKV0VTaVotbExtVHJraVk3SThacnpubTJwMGQ2cnV5NGhsb25VLUFPYS14NXQ3d1A2WF9ScVY1RVVXdms3NnZaSFU?oc=5)
-   - 观察者网 · 12-21 08:13
-5. [文旅新探｜世遗焕彩 一园千面——颐和园保护性修缮续文脉 - 新华网](https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHB1bF9pUHlHLS1tRFFoSnQtcG5kZG81dW9NcVJBaXlicnB6bm5vUUtOMlZCNTZqOFhZSjJkeGp5SS1EVC1aWUJDdl9ZbWZZWjVKWnlYV1pfQWNyNWkzRThnRzBMLTJwMEVubXMwTGw1ejdsd3BUVl9FZUNNQ1RVVGdB?oc=5)
-   - 新华网 · 12-21 09:07
-6. [国产第三代“雪豹”向南极内陆挺进 - 新华网](https://news.google.com/rss/articles/CBMifkFVX3lxTE80Vm5hRlEwYkdjMHJLa1pJU29nN3o0TXhyMzRXbmNZMG5xVUI1ZzZLRE1rbkU3ZzNnVHNuZ0dGcU96U3EtN3VWSkF0b2FKZHRkajBKeGptNTcxQVRWNmpYeDZ4bzdWTkZ5OU1xNXpvTG13bV9PVnNneWE5ZktXZw?oc=5)
-   - 新华网 · 12-21 08:54
-7. [中国农业发展银行总行专家委员会原委员杜晓力被开除党籍和公职 - 新华网](https://news.google.com/rss/articles/CBMigwFBVV95cUxQR3Z6WG1Rd2gxZkhRaDBwcGxJNzlFMXlmY1J5eU5jY0xWZUYwV29VcnB2eFdIeTh3YmtjTzlDR1Z6SVBfOHZSaXlmd2s1ZjFkRXJsQnMxU2w2MUtVcHd5MF9zYU9pVHBKUDFOWkhsNW9ER3hLN1JaUWMzZkh3MFoyTFNFRQ?oc=5)
-   - 新华网 · 12-21 10:05
-8. [我国成功发射卫星互联网低轨32组卫星 - 新华网](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlEyaXhrZ0xRbVlfSXF0cG81RjAyemN3dnFjUHdpOE53T2NxbW44RFVwM2NVNUxZYlFQMmNBN3hxWGJXOUViNTNKaVRxREVMdWo5YW9CcHJzaWdZMmg0SDRDbmhGaFNBcjl3Ujdncy00cHo1MDhJVC1UdjB5bHZIXzhZMA?oc=5)
-   - 新华网 · 12-21 10:26
-9. [甘肃地震救援现场挖出《马克思恩格斯文选》 网民质疑作秀 - 联合早报](https://news.google.com/rss/articles/CBMia0FVX3lxTE45SlRHbjJrSDZxaGFqVTU4TzItSjk3M2pMREVmTkRLY2ZTd3F2WVpjVDdzaEFfN0FQY2dnUUIyTnhRakVmTFZtbVRzQ21aS0N4dFVwZzFmNlZtRnUtdzkySU4wLXJzM0xDeWhv?oc=5)
-   - 联合早报 · 12-21 09:16
-10. [中央气象台：今晚至明天新疆、黑龙江等地有小到中雪；云南、海南等地有小雨；辽东半岛、山东半岛等地有4~5级风 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE01VWdpZW1rbF9TSWl1YWljbVF4bDhFNjdCck5hNHZfd25hQkpPT3V3MkNVbEVxeVJlcXdrX2puR3FWUWh4N2lacEhuZ0VHRXhZX0lndjRBbjhCeWs2UGVfZQ?oc=5)
-   - ThePaper.cn · 12-21 07:02
+1. [吕建中：“能源富足”为什么成为G20迈阿密峰会优先议程 - 搜狐网](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMGtIa09OellzeU5xbkRodDVxN3lkV2l5dDlkTEZ2WUxTVkt5emJsaGJLcmw1VkYwM3oxdTdTT0ZwbUpOQW1Md0g0SkxOTXc3NHVtQVJCN2Z6bmp2MkZNc0VMZS1uUjk5R1E1RXExZ2N1amR5Q3BhR0ZhT0p2eXAxbDZiaFhmSWdV?oc=5)
+   - 搜狐网 · 12-22 10:13
+2. [习近平听取岑浩辉述职报告 - 中国共产党新闻网](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mc1AwX0JpTjFUMTVWRDlSZzd0aHNZQ1E5N1RLRi1IWVBXV1BZLWQ2bGhtaXg1dFRNM2pGT1V0eVNzcVV6S2JkT0ZQN3Y5MXVGY0tZZG9BelUyNHZNckY0dFFxeVFtckpaYmJV?oc=5)
+   - 中国共产党新闻网 · 12-22 08:49
+3. [武切维奇被捕，武契奇召开紧急记者会：这是政治迫害 - 红歌会网](https://news.google.com/rss/articles/CBMicEFVX3lxTE9NdVIzR1dHV21zMG9GeVliWUNvVEVwTWZ6RjhGdGpEcUFnai1sUjJXWlVoczFncElrUnVmRklUaHJtajd2Z0trLVpwdV9UQ01qZi1iUUFCZGZpMDdfenJ3eHdQLUhFWE80aTRKZG1zUGo?oc=5)
+   - 红歌会网 · 12-22 08:30
+4. [今明天我国大部短暂升温 新一股寒潮明起影响我国 - 央视网](https://news.google.com/rss/articles/CBMieEFVX3lxTE92Q203RW03SE16UjVYdVJiSmNobTNzdHRFdzZncnhTX1ZlcUF5dHZib2F6QkczNEZkMzFLVWRnX0V4ZjVFcm5Ndlh4bVh2THZsLUFkSjdiQms3bU5WcldDNkg5NE90azU0THBmUGxfNnBsQS1wM25ROA?oc=5)
+   - 央视网 · 12-22 11:11
+5. [上海网约车新规首日合规司机日入破千 出租车生意好转 - 中华网](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xVTRDM2JKNGk3UzVHMmdnVTZ3ZTFUeVp1SXotVDZ2Z2RXMlc5RTVDWmcxYlFxdUJ4VHBSZ2xqV1NGUkU1bl9QZzRVa3FkcFdwSEw4WGc2QnBES3hiN2JCaEU2TDlPNFZCZC1VM2NBbkw?oc=5)
+   - 中华网 · 12-22 10:10
+6. [外交部介绍世界人工智能合作组织首任秘书长情况 - 求是](https://news.google.com/rss/articles/CBMifEFVX3lxTE9IWEsxVnEzVzRoTExNcEFCS3U4U2s0MW5kSWRqZWx1em5NYThiNXJ3WE80SUIyRDA5NV9BQ1JrXzYtWTNkM2ZOOTBtaFpMUG1jbmZJTXVfTjBXM1RpcW1hMUFCOGpNMDZ5XzFydlB2UVFoQjNReUthX0QwSW0?oc=5)
+   - 求是 · 12-22 08:48
+7. [新疆生产建设兵团原党委常委、副司令员李旭被提起公诉 - 北京日报](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeUxZdUJwaktOV1pleEJUUHZyN2l6VFBsUEg3RjZFanBlOU0zS24zWGp1RUtKNm9WUkFQQVVwT1l3amRidF9KQXhjVE43cDRxXzBkMV82OGZYSEFUUk1QRkZXRjJRR2NpMWlGNnhDMWtjUkItLUluZ3BRbFJQM3VONjVFRUdQc2hPOG9UZk9USDFJU2lVb2V3emhmNG1aaDNCSnlndHRxSzN2SmFicmc?oc=5)
+   - 北京日报 · 12-22 10:02
+8. [三部门推动高雅艺术进校园活动 累计覆盖学校1.35万所 - 央视网](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZFFSSXFMZ0gwN0RRcUoyRm9TNUpucWY0cGZPalltTkU0ZDRhSmxyVUNFOVotdGoyUW8xTjh1bFg3SmE0bEcxdTVoNDZCeGFCX0dEekt4a2hMRW1ITHE3UXA3NmNyVldfcTlHOHNZRGRMTmR4eHNUcw?oc=5)
+   - 央视网 · 12-22 00:52
+9. [焦点访谈丨震区一线纪实：青龙村受灾群众搬进板房过冬 - 昆明信息港](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RTFUySTE4UTFZdUZKNFZ4MXV2SF80RWw5aUhCc1BlektWLV9OMzZURFIwMjhrQXhMdnpBXzE5RVY5NlNRYVNTbEpsNm51RW84eHRpYkVMYWM0cFUtNTZ6eGVkNm5lUQ?oc=5)
+   - 昆明信息港 · 12-22 09:57
+10. [库车市：一席百家宴 冬至话团圆 - 中新网·新疆](https://news.google.com/rss/articles/CBMigwFBVV95cUxPeXI4b1U5U2NjQ0lXWUVXSjh3OGdMdVVmWUVkeUhhTzlIRW53ZjF6QjFpazd1MnhBVkx3andLNS1JOUFERGJZRWdTNlEyVkJJWE92YlJpQnJNRm0yZjZzVU5VY1JDZ3U0WDBneXQ2UFU0RVlaOExUc19uR0swc0VLN3dDNA?oc=5)
+   - 中新网·新疆 · 12-21 18:57
