@@ -1,22 +1,22 @@
-# Google News Daily (2026-12-22)
+# Google News Daily (2026-12-23)
 
-1. [吕建中：“能源富足”为什么成为G20迈阿密峰会优先议程 - 搜狐网](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMGtIa09OellzeU5xbkRodDVxN3lkV2l5dDlkTEZ2WUxTVkt5emJsaGJLcmw1VkYwM3oxdTdTT0ZwbUpOQW1Md0g0SkxOTXc3NHVtQVJCN2Z6bmp2MkZNc0VMZS1uUjk5R1E1RXExZ2N1amR5Q3BhR0ZhT0p2eXAxbDZiaFhmSWdV?oc=5)
-   - 搜狐网 · 12-22 10:13
-2. [习近平听取岑浩辉述职报告 - 中国共产党新闻网](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mc1AwX0JpTjFUMTVWRDlSZzd0aHNZQ1E5N1RLRi1IWVBXV1BZLWQ2bGhtaXg1dFRNM2pGT1V0eVNzcVV6S2JkT0ZQN3Y5MXVGY0tZZG9BelUyNHZNckY0dFFxeVFtckpaYmJV?oc=5)
-   - 中国共产党新闻网 · 12-22 08:49
-3. [武切维奇被捕，武契奇召开紧急记者会：这是政治迫害 - 红歌会网](https://news.google.com/rss/articles/CBMicEFVX3lxTE9NdVIzR1dHV21zMG9GeVliWUNvVEVwTWZ6RjhGdGpEcUFnai1sUjJXWlVoczFncElrUnVmRklUaHJtajd2Z0trLVpwdV9UQ01qZi1iUUFCZGZpMDdfenJ3eHdQLUhFWE80aTRKZG1zUGo?oc=5)
-   - 红歌会网 · 12-22 08:30
-4. [今明天我国大部短暂升温 新一股寒潮明起影响我国 - 央视网](https://news.google.com/rss/articles/CBMieEFVX3lxTE92Q203RW03SE16UjVYdVJiSmNobTNzdHRFdzZncnhTX1ZlcUF5dHZib2F6QkczNEZkMzFLVWRnX0V4ZjVFcm5Ndlh4bVh2THZsLUFkSjdiQms3bU5WcldDNkg5NE90azU0THBmUGxfNnBsQS1wM25ROA?oc=5)
-   - 央视网 · 12-22 11:11
-5. [上海网约车新规首日合规司机日入破千 出租车生意好转 - 中华网](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xVTRDM2JKNGk3UzVHMmdnVTZ3ZTFUeVp1SXotVDZ2Z2RXMlc5RTVDWmcxYlFxdUJ4VHBSZ2xqV1NGUkU1bl9QZzRVa3FkcFdwSEw4WGc2QnBES3hiN2JCaEU2TDlPNFZCZC1VM2NBbkw?oc=5)
-   - 中华网 · 12-22 10:10
-6. [外交部介绍世界人工智能合作组织首任秘书长情况 - 求是](https://news.google.com/rss/articles/CBMifEFVX3lxTE9IWEsxVnEzVzRoTExNcEFCS3U4U2s0MW5kSWRqZWx1em5NYThiNXJ3WE80SUIyRDA5NV9BQ1JrXzYtWTNkM2ZOOTBtaFpMUG1jbmZJTXVfTjBXM1RpcW1hMUFCOGpNMDZ5XzFydlB2UVFoQjNReUthX0QwSW0?oc=5)
-   - 求是 · 12-22 08:48
-7. [新疆生产建设兵团原党委常委、副司令员李旭被提起公诉 - 北京日报](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeUxZdUJwaktOV1pleEJUUHZyN2l6VFBsUEg3RjZFanBlOU0zS24zWGp1RUtKNm9WUkFQQVVwT1l3amRidF9KQXhjVE43cDRxXzBkMV82OGZYSEFUUk1QRkZXRjJRR2NpMWlGNnhDMWtjUkItLUluZ3BRbFJQM3VONjVFRUdQc2hPOG9UZk9USDFJU2lVb2V3emhmNG1aaDNCSnlndHRxSzN2SmFicmc?oc=5)
-   - 北京日报 · 12-22 10:02
-8. [三部门推动高雅艺术进校园活动 累计覆盖学校1.35万所 - 央视网](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZFFSSXFMZ0gwN0RRcUoyRm9TNUpucWY0cGZPalltTkU0ZDRhSmxyVUNFOVotdGoyUW8xTjh1bFg3SmE0bEcxdTVoNDZCeGFCX0dEekt4a2hMRW1ITHE3UXA3NmNyVldfcTlHOHNZRGRMTmR4eHNUcw?oc=5)
-   - 央视网 · 12-22 00:52
-9. [焦点访谈丨震区一线纪实：青龙村受灾群众搬进板房过冬 - 昆明信息港](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RTFUySTE4UTFZdUZKNFZ4MXV2SF80RWw5aUhCc1BlektWLV9OMzZURFIwMjhrQXhMdnpBXzE5RVY5NlNRYVNTbEpsNm51RW84eHRpYkVMYWM0cFUtNTZ6eGVkNm5lUQ?oc=5)
-   - 昆明信息港 · 12-22 09:57
-10. [库车市：一席百家宴 冬至话团圆 - 中新网·新疆](https://news.google.com/rss/articles/CBMigwFBVV95cUxPeXI4b1U5U2NjQ0lXWUVXSjh3OGdMdVVmWUVkeUhhTzlIRW53ZjF6QjFpazd1MnhBVkx3andLNS1JOUFERGJZRWdTNlEyVkJJWE92YlJpQnJNRm0yZjZzVU5VY1JDZ3U0WDBneXQ2UFU0RVlaOExUc19uR0swc0VLN3dDNA?oc=5)
-   - 中新网·新疆 · 12-21 18:57
+1. [中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议 - 山东省工业和信息化厅](https://news.google.com/rss/articles/CBMic0FVX3lxTE9fVUsyRG1FVkllUk5WRUVuRzhFbm1FeEJiVTd3S1BuMjBrMmtKd1ZrSWg1dmRETVFRU1o4NVUydGFMYnhqeG9VUVNTWWZPbUw5VTVNdEl6NmhsdHJrclFGazRPcXRoeGVSUEVhdVJ5Sm83N2c?oc=5)
+   - 山东省工业和信息化厅 · 12-23 11:36
+2. [特朗普总统会晤以色列新总理 伊朗与加沙成重点 - 美国之音](https://news.google.com/rss/articles/CBMihAFBVV95cUxPeWtCWUFxY2JWa2pkV0dFTERGUHp4bjJ6REhEbzFWcV9HdTdHVnRmbFhwOGppcDVNcUdFeDd3THNORklNUzREYVpJblBLdGFBWlBzNXQtX0ZLeGpyV0RITXBaay13Zzd6VmEydUgwTHhDalhoeEx1ZEk1MHhVZDdaeGdlczjSAYcBQVVfeXFMT2NsbEI4UEdkQWNEb2JtY0R2NlFwU2dCWTRNaklFcDhSMWlPQS1hSE1VLU9YMjRJQUQ2aWpPeV85ZnF1ZHhSaUVuTHRacDFHTnlFRHFFbzlweURqQ0ZUcnVuWFJ2bEREakRDd01qMEV2RGljRmt4bEVPSnRQaU1FVDNiSVBiczh3?oc=5)
+   - 美国之音 · 12-23 10:24
+3. [寒潮预警：中东部大部气温将下降6至8℃ 东北局地降幅超14℃ - 新华网](https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2lGeXdlMUxvT3dqdXJXY004dDZ2al9UZWJRUkdRb0pHSnZSRTBXUzdPcExja2lmaHd5SUNZSkRBRWI2dDU4c3Y5TlJMVkpGWXR2QzF6Z00xOXEzU0F0a1NYX0tDWjBxU1VQbVNfMW1HRXhSTlJnSzVJT0o1eTZ6NUdTTQ?oc=5)
+   - 新华网 · 12-23 08:27
+4. [古特雷斯联合国秘书长任期结束 新人选尚未能确定 安理会提名临时秘书长 - dw.com](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdGYtVzBkdi0zeGVxNFR4NzFEMFZfZDFhaXhxalJBWHRYOGdOWWRKQjFHV0dRcFJkTTZNMzQ4aGFZR3JEM0pGRXpkOXRQNXF5WGtOZFh6cWFiUGVWdXpJcFRWTWdYLXZqQy1VSTc5ajhDMDRPYTloS3ZibU5veFJpQm9vUDgzVjI2ODFVOWhpY0piMWZ2MXJuMlVTb25NV0hDZmNUamRCTkc0bF81TFZVcFJWUXZtb09CTEZpN2szZUw1aC13ZVNNank4bjVwSnRzMDdlR2R6Q2VJMko5SFZySU4xTXJ5RDFQUDktdktySEdSRlZWSDBla1BLblY0Q0R1bXRJNUp0aFF6aERFUW5Za1JxTFlQRFJsSnVnNmJxY1R2WjF3cktLT3lGVXh4LWl2U2JIVWphQVk3eXJtOFdVdEFLTWRjZDktTkhIa0EyMVTSAdACQVVfeXFMTmdJaGphWTJGbVRiMjFhZ0o1dE53dTNLRXl1NTJDaU1BUXY4d1FRMDBtU25aODBmdE9acF9mYmlINTJFQ1FQZmNUNUU2ZDVvQ3BSNDV5MEtZZzJ2STJkLVpLTHFCT1NuRFpvQmhkMTNGMy12VzZkem5xRzI5WkxhaXJZTVlBR0xXX05pTVdQcmNQM2trMFpveDJGWmFGclNZU01zVVBNWWtMM3dkaUtXX3NIaXd2aERQQnB5ZDdld3BWdXFqYURTMWxDcFlZTjZ0dkw1VGtpM3ZiSjdxa2k2YVBmTGVlWkRqMG1YODBiZTN3ZzEyVm40MGtJSk5JbTlfaUV2cXpsN2tGUklfbFU0OTh3bUM5X2dzTGhyVmRZZ1Y4Sl9Pb2g1VXV4WVNZTDd5dms0c2oyVk1pS2MtM2R1SW43WWI0WWVXd1Nwd09UTWsy?oc=5)
+   - dw.com · 12-22 23:12
+5. [一见·听取述职报告，习近平主席牵挂港澳发展 - 新湖南](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sNGtkUkJLc0RoWlprQTRyaFdBcDVZSXJzWWJGQVMtWVVYWXVZVUVpVU16cVAzb29GM3V1YTFrVmVpQmU0UGZnWms5THFWNXRjOXc0Njl4M2tYWks2bHdr?oc=5)
+   - 新湖南 · 12-23 06:30
+6. [聚焦科交会｜一批高校科技成果转移转化项目签约，总金额约2.6亿元 - 重庆日报](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYU1QOFp1N1REZTRITnJHQU44dGRGckY1Ul9fV2puWHE1d0gzLURMN0V4Yy1QWjNnZFNza2lWZzM4UVh5b25hRUVaQ3JzUzlBQWZRNXhXVjNCS2d1anpUOQ?oc=5)
+   - 重庆日报 · 12-22 22:40
+7. [安全生产治本攻坚三年行动累计发现重大事故隐患302万项 - 新华网](https://news.google.com/rss/articles/CBMid0FVX3lxTE9yb0p1ZWx2OFk3RjRfUnBqdDNXZFVXd29PUlE3SHNOLWZ5X2hVMnNqTDEtVHZMU2d0NWFDZjB5SGhwNTZ3NE5vWWhJb1JfUS0tOWNfSVZhdndtQVh6N09HYnl6OFh5OTktUnR0dlZqRTAtSWRWcmtB?oc=5)
+   - 新华网 · 12-23 10:14
+8. [总书记的人民情怀丨“让愿担当、敢担当、善担当蔚然成风” - 南京广播电视台](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4UVBXQmRPTEt6bDVJSWpWWWVGU09sV3NDTVVra3RibWdOS0lHUnZybVdEZXJiSVFSLS1XX1dsaWx2VlR2WWNqZEVKbEVSTGtGX1JDTnE4bmFhREg1bnZCeFU5Z3U?oc=5)
+   - 南京广播电视台 · 12-23 08:46
+9. [新疆维吾尔自治区公安厅原一级巡视员和进强接受纪律审查和监察调查 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpSmFKU2dZTGpONjNraGRUMGRHdXd6ajd4OTU5Y0RUQl85SWFhbGVscEJuS0k0T0xSQkFIQ0pabXpxVnhLeWZiLVQyQjY?oc=5)
+   - 凤凰网 · 12-23 09:02
+10. [台湾艺人主持“双城论坛”遭绿营侧翼攻击，国台办回应 - 北京日报](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUzFNbjBDXzd0ZTBqdVpiOFY2emk4Y2otUUlVYUNrNDRBLXFSbWRVU1lDYVpFUkJTcmVuWkk2eGNuVHQtN3EtMlFVWDRTbzNIUG4wRXdTQjBXMUtDWlQ5cHBRblB0cXRZeTRETjMyQVlmajd0bmxWNEJPaXNZZzNWSUlIa0owUEhXQmp4WlU0aGNOQkZ2a2JGVlkydG9ZRnR1RGVZOThfRGlkdjA5bmc?oc=5)
+   - 北京日报 · 12-23 10:35
