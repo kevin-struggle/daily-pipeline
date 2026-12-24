@@ -1,22 +1,22 @@
-# Google News Daily (2026-12-23)
+# Google News Daily (2026-12-24)
 
-1. [中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议 - 山东省工业和信息化厅](https://news.google.com/rss/articles/CBMic0FVX3lxTE9fVUsyRG1FVkllUk5WRUVuRzhFbm1FeEJiVTd3S1BuMjBrMmtKd1ZrSWg1dmRETVFRU1o4NVUydGFMYnhqeG9VUVNTWWZPbUw5VTVNdEl6NmhsdHJrclFGazRPcXRoeGVSUEVhdVJ5Sm83N2c?oc=5)
-   - 山东省工业和信息化厅 · 12-23 11:36
-2. [特朗普总统会晤以色列新总理 伊朗与加沙成重点 - 美国之音](https://news.google.com/rss/articles/CBMihAFBVV95cUxPeWtCWUFxY2JWa2pkV0dFTERGUHp4bjJ6REhEbzFWcV9HdTdHVnRmbFhwOGppcDVNcUdFeDd3THNORklNUzREYVpJblBLdGFBWlBzNXQtX0ZLeGpyV0RITXBaay13Zzd6VmEydUgwTHhDalhoeEx1ZEk1MHhVZDdaeGdlczjSAYcBQVVfeXFMT2NsbEI4UEdkQWNEb2JtY0R2NlFwU2dCWTRNaklFcDhSMWlPQS1hSE1VLU9YMjRJQUQ2aWpPeV85ZnF1ZHhSaUVuTHRacDFHTnlFRHFFbzlweURqQ0ZUcnVuWFJ2bEREakRDd01qMEV2RGljRmt4bEVPSnRQaU1FVDNiSVBiczh3?oc=5)
-   - 美国之音 · 12-23 10:24
-3. [寒潮预警：中东部大部气温将下降6至8℃ 东北局地降幅超14℃ - 新华网](https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2lGeXdlMUxvT3dqdXJXY004dDZ2al9UZWJRUkdRb0pHSnZSRTBXUzdPcExja2lmaHd5SUNZSkRBRWI2dDU4c3Y5TlJMVkpGWXR2QzF6Z00xOXEzU0F0a1NYX0tDWjBxU1VQbVNfMW1HRXhSTlJnSzVJT0o1eTZ6NUdTTQ?oc=5)
-   - 新华网 · 12-23 08:27
-4. [古特雷斯联合国秘书长任期结束 新人选尚未能确定 安理会提名临时秘书长 - dw.com](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdGYtVzBkdi0zeGVxNFR4NzFEMFZfZDFhaXhxalJBWHRYOGdOWWRKQjFHV0dRcFJkTTZNMzQ4aGFZR3JEM0pGRXpkOXRQNXF5WGtOZFh6cWFiUGVWdXpJcFRWTWdYLXZqQy1VSTc5ajhDMDRPYTloS3ZibU5veFJpQm9vUDgzVjI2ODFVOWhpY0piMWZ2MXJuMlVTb25NV0hDZmNUamRCTkc0bF81TFZVcFJWUXZtb09CTEZpN2szZUw1aC13ZVNNank4bjVwSnRzMDdlR2R6Q2VJMko5SFZySU4xTXJ5RDFQUDktdktySEdSRlZWSDBla1BLblY0Q0R1bXRJNUp0aFF6aERFUW5Za1JxTFlQRFJsSnVnNmJxY1R2WjF3cktLT3lGVXh4LWl2U2JIVWphQVk3eXJtOFdVdEFLTWRjZDktTkhIa0EyMVTSAdACQVVfeXFMTmdJaGphWTJGbVRiMjFhZ0o1dE53dTNLRXl1NTJDaU1BUXY4d1FRMDBtU25aODBmdE9acF9mYmlINTJFQ1FQZmNUNUU2ZDVvQ3BSNDV5MEtZZzJ2STJkLVpLTHFCT1NuRFpvQmhkMTNGMy12VzZkem5xRzI5WkxhaXJZTVlBR0xXX05pTVdQcmNQM2trMFpveDJGWmFGclNZU01zVVBNWWtMM3dkaUtXX3NIaXd2aERQQnB5ZDdld3BWdXFqYURTMWxDcFlZTjZ0dkw1VGtpM3ZiSjdxa2k2YVBmTGVlWkRqMG1YODBiZTN3ZzEyVm40MGtJSk5JbTlfaUV2cXpsN2tGUklfbFU0OTh3bUM5X2dzTGhyVmRZZ1Y4Sl9Pb2g1VXV4WVNZTDd5dms0c2oyVk1pS2MtM2R1SW43WWI0WWVXd1Nwd09UTWsy?oc=5)
-   - dw.com · 12-22 23:12
-5. [一见·听取述职报告，习近平主席牵挂港澳发展 - 新湖南](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sNGtkUkJLc0RoWlprQTRyaFdBcDVZSXJzWWJGQVMtWVVYWXVZVUVpVU16cVAzb29GM3V1YTFrVmVpQmU0UGZnWms5THFWNXRjOXc0Njl4M2tYWks2bHdr?oc=5)
-   - 新湖南 · 12-23 06:30
-6. [聚焦科交会｜一批高校科技成果转移转化项目签约，总金额约2.6亿元 - 重庆日报](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYU1QOFp1N1REZTRITnJHQU44dGRGckY1Ul9fV2puWHE1d0gzLURMN0V4Yy1QWjNnZFNza2lWZzM4UVh5b25hRUVaQ3JzUzlBQWZRNXhXVjNCS2d1anpUOQ?oc=5)
-   - 重庆日报 · 12-22 22:40
-7. [安全生产治本攻坚三年行动累计发现重大事故隐患302万项 - 新华网](https://news.google.com/rss/articles/CBMid0FVX3lxTE9yb0p1ZWx2OFk3RjRfUnBqdDNXZFVXd29PUlE3SHNOLWZ5X2hVMnNqTDEtVHZMU2d0NWFDZjB5SGhwNTZ3NE5vWWhJb1JfUS0tOWNfSVZhdndtQVh6N09HYnl6OFh5OTktUnR0dlZqRTAtSWRWcmtB?oc=5)
-   - 新华网 · 12-23 10:14
-8. [总书记的人民情怀丨“让愿担当、敢担当、善担当蔚然成风” - 南京广播电视台](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4UVBXQmRPTEt6bDVJSWpWWWVGU09sV3NDTVVra3RibWdOS0lHUnZybVdEZXJiSVFSLS1XX1dsaWx2VlR2WWNqZEVKbEVSTGtGX1JDTnE4bmFhREg1bnZCeFU5Z3U?oc=5)
-   - 南京广播电视台 · 12-23 08:46
-9. [新疆维吾尔自治区公安厅原一级巡视员和进强接受纪律审查和监察调查 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpSmFKU2dZTGpONjNraGRUMGRHdXd6ajd4OTU5Y0RUQl85SWFhbGVscEJuS0k0T0xSQkFIQ0pabXpxVnhLeWZiLVQyQjY?oc=5)
-   - 凤凰网 · 12-23 09:02
-10. [台湾艺人主持“双城论坛”遭绿营侧翼攻击，国台办回应 - 北京日报](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUzFNbjBDXzd0ZTBqdVpiOFY2emk4Y2otUUlVYUNrNDRBLXFSbWRVU1lDYVpFUkJTcmVuWkk2eGNuVHQtN3EtMlFVWDRTbzNIUG4wRXdTQjBXMUtDWlQ5cHBRblB0cXRZeTRETjMyQVlmajd0bmxWNEJPaXNZZzNWSUlIa0owUEhXQmp4WlU0aGNOQkZ2a2JGVlkydG9ZRnR1RGVZOThfRGlkdjA5bmc?oc=5)
-   - 北京日报 · 12-23 10:35
+1. [全国老干部工作先进集体名单 - 人民网](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4LUt3ZTk1QmVjNnhWcVBhU3RhQ3NlejVGamhPLTdZZTJMTnBBeTYwM3hYWjFvWjRJNFlNaDFqMzh0U1B3OVBpcC16SExCYVhBNy05NFg0bV9QcTc5eHRTQVh1YWgtbXVkNkE?oc=5)
+   - 人民网 · 12-24 08:45
+2. [新闻8点见丨山西运城新绛一化工厂爆炸；汽车强制性国家标准发布 - 新京报](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAya1ZtQU8wWkhGRER0dUJSOEp3ZkIyOERCbTZjdFIyZWIteDEyRDZFUG5vQjVEaXBfUEE4TmdGX1RfRTdJMTluNG1GdGZqTVd0NGNqSjJySVplek52ZlRrUlNVMFc?oc=5)
+   - 新京报 · 12-24 07:43
+3. [特朗普当面说以色列不缺钱，新总理转头找前任问个明白 - 观察者网](https://news.google.com/rss/articles/CBMic0FVX3lxTE9FOTRnSlQ0QzJ6cXRrUmFDTFI2Y2ZSV2tkcEZ6U3NrdXlXWWJfdThmQnBYZEVzWXg3OVlDd0NwSXlLbWZPdkpnNUdNRU9ZUTBpaFBPN01ub19mUEdOMGtHMnN1TXVHWGV5aWlqX0VuaHpvdEU?oc=5)
+   - 观察者网 · 12-24 07:54
+4. [北京高校摩洛哥籍教师撰文：中国在全球治理中的重要作用持续提升 - 中阿合作论坛](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IcnRWMXJCc1g0R0JiWG0zdDNoT3ZwLVRzZlBHcmVsQnU2d2VKQUtnZXRhTERNaV8tS2VBdnMzQjBybnBVeTM0NXYyV0pyZDVOOUswWU56NHhWWVpTMGVXV2s0UWJpT3h0cHEtUklxU3VGVDlj?oc=5)
+   - 中阿合作论坛 · 12-23 18:12
+5. [近观2026｜枝叶关情 - 人民网](https://news.google.com/rss/articles/CBMickFVX3lxTFBPbHVzWkk2U1dYQWx4MGRrSTR2RGMyakNhTVpHS3dJY1VicU5OVlVaSFhVS3k1UG5zaHhVVEZQeTBLcHhfY3ZJSTg5cU1mZHFmc1hyMk5Mc3B1QUtvN042Um9yLWJSQmlBTzNKalo2LUFJQQ?oc=5)
+   - 人民网 · 12-24 08:50
+6. [青观气象｜世界气象组织：超强厄尔尼诺接近峰值，影响将持续至2027年 - 中国青年网](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGa1JzODh6SFlUVC1NUXV0Q0xkN1pJeFp6cnIzRVVBcDVsaGRGVTdtR2JUSWRrRnlLN2xmcGdwNVphVG95N0N0SkJHaHRFVmxhYlp0Y2RyWHJFTWFYc3NITklKZ0Fta3M?oc=5)
+   - 中国青年网 · 12-23 21:25
+7. [第二次台湾岛以东海域海上交通专项执法启动 - 新华网](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY2RucHFma0RySlNXYVpVOEpWd0o0bjZYVVBXN0FfQTFWYXJVY0ZwZjd1SjRmLWh0ZTV6bkhuSTd1N1BPdlY2bkhHUS1QZEl0Q01EOXB1cVpKZEU2dFFWenRWQ0hNRTdCS0JSeFlORjR0ZUlsTVJkbENJeDVGdDRGMEJkM1RWMldjYnczTndMNUVvcW50Rk56ekNn?oc=5)
+   - 新华网 · 12-24 10:06
+8. [国家税务总局大连市税务局原一级巡视员谷兆春接受审查调查 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2NlI2b2lucGJFNF9EZlhoSFQySHRxTk5vaTNQOVpZNzlSaVVPUl9LZ3N4OVM0SkcyeWJLbUZsMnE5eFlicmpOYlRvNjM?oc=5)
+   - 凤凰网 · 12-24 09:04
+9. [寒潮将逐步影响中东部地区 气温下降注意防寒保暖 - 中新经纬](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85S1RKU1ctOVY4d1l2TUZVVEFocFZFdXJOMEFPY0RIV2RPNjhDTERDR1RIUGpZdTdsb2lEanUwWkhOMlF5YXlrME5wREdKNk5RejI1X3BKdjJ1dC1mUEdLZ01tcjhOdTA?oc=5)
+   - 中新经纬 · 12-24 09:38
+10. [实践站里小团圆 河北望都冬至饺子宴暖了乡邻 - 搜狐网](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGJoSzlnSTJvNEljNDZNVW5MQXFCX1MwZXQtblgxTlc1SmJ3WjdmN0FkczVReHVVNnJlNU9WOEhzNUhEZC0zWXNNMVdyTzNmd3NzMEpkZGt6U1hWTjdZdUlyR0pDdjdkOThJblY4SHFPdGxIeGxtRjJnaXYzUEs2cTdnNllxVkE0?oc=5)
+   - 搜狐网 · 12-24 07:28
