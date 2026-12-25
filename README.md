@@ -14,21 +14,21 @@ A daily automation pipeline: GitHub Actions runs once a day to append a check-in
 ## Stats
 
 <!-- STATS:START -->
-- Total check-ins: **10** days
-- Current streak: **10** days
-- Last run: `2026-12-24 12:14:40` (UTC+8)
+- Total check-ins: **11** days
+- Current streak: **11** days
+- Last run: `2026-12-25 11:56:26` (UTC+8)
 <!-- STATS:END -->
 
 ## Today's News
 
 <!-- NEWS:START -->
-Last updated: `2026-12-24 12:14` (UTC+8), full list in [`news/latest.md`](news/latest.md).
+Last updated: `2026-12-25 11:56` (UTC+8), full list in [`news/latest.md`](news/latest.md).
 
-1. [全国老干部工作先进集体名单 - 人民网](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4LUt3ZTk1QmVjNnhWcVBhU3RhQ3NlejVGamhPLTdZZTJMTnBBeTYwM3hYWjFvWjRJNFlNaDFqMzh0U1B3OVBpcC16SExCYVhBNy05NFg0bV9QcTc5eHRTQVh1YWgtbXVkNkE?oc=5)
-2. [新闻8点见丨山西运城新绛一化工厂爆炸；汽车强制性国家标准发布 - 新京报](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAya1ZtQU8wWkhGRER0dUJSOEp3ZkIyOERCbTZjdFIyZWIteDEyRDZFUG5vQjVEaXBfUEE4TmdGX1RfRTdJMTluNG1GdGZqTVd0NGNqSjJySVplek52ZlRrUlNVMFc?oc=5)
-3. [特朗普当面说以色列不缺钱，新总理转头找前任问个明白 - 观察者网](https://news.google.com/rss/articles/CBMic0FVX3lxTE9FOTRnSlQ0QzJ6cXRrUmFDTFI2Y2ZSV2tkcEZ6U3NrdXlXWWJfdThmQnBYZEVzWXg3OVlDd0NwSXlLbWZPdkpnNUdNRU9ZUTBpaFBPN01ub19mUEdOMGtHMnN1TXVHWGV5aWlqX0VuaHpvdEU?oc=5)
-4. [北京高校摩洛哥籍教师撰文：中国在全球治理中的重要作用持续提升 - 中阿合作论坛](https://news.google.com/rss/articles/CBMidEFVX3lxTE9IcnRWMXJCc1g0R0JiWG0zdDNoT3ZwLVRzZlBHcmVsQnU2d2VKQUtnZXRhTERNaV8tS2VBdnMzQjBybnBVeTM0NXYyV0pyZDVOOUswWU56NHhWWVpTMGVXV2s0UWJpT3h0cHEtUklxU3VGVDlj?oc=5)
-5. [近观2026｜枝叶关情 - 人民网](https://news.google.com/rss/articles/CBMickFVX3lxTFBPbHVzWkk2U1dYQWx4MGRrSTR2RGMyakNhTVpHS3dJY1VicU5OVlVaSFhVS3k1UG5zaHhVVEZQeTBLcHhfY3ZJSTg5cU1mZHFmc1hyMk5Mc3B1QUtvN042Um9yLWJSQmlBTzNKalo2LUFJQQ?oc=5)
+1. [京冀首条跨省域城市轨道交通线路12月26日开通 - 新华网](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHRpWXp6akhUU2NOYkg4LWExTXZkMTBfQ0lRdWRWQ1pHRUxFMlBoVzB3a2pOdFl2SkJZb1VXeFFhbUoyVi1GcDVsWld3b19lTzVobmYxMC03U2xSTG5sUUZXdGtTdmtCR3lFeVNDMkRPT0JIRWlWVnNzeHgwM1NlU2s5ZWYtSlE?oc=5)
+2. [它来啦，2026年度最大满月 - 四川新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvanMtTDdNVnFrZlk0ZnZ6c0pwanFJRHpIMGRudEV3UjdVMUV5OHRLbFdrWVpVRGV2cFVHYlQxbmczSVFMVVB4TFZJZC15U0pqSXh3WU4tUHpqU285cUVvTUdxYw?oc=5)
+3. [平陆运河通航百日 货运量超500万吨 - 中国共产党新闻网](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LTkR0clJnd0FrU0VMblpESFNDM3pkbXotcTF0bm1GeGVveUJaQndkRkM1QmJxTzBWaGxsd3JjXzFKSDJ2VVRFaWE1WjdpcnlpR3RJRHFrbDZmaDA1MktmaE9IR3QxRGE5bHc?oc=5)
+4. [【新思想引领新征程】富民产业托起乡村幸福生活 - 人民网](https://news.google.com/rss/articles/CBMickFVX3lxTE1FTGpWTVNXWXBhY1NaZHhwSEdFMExRV0VYOFc0bmJGZlFRTVJCYmFxaVBLS2ZqU1l0cGhjcUwwdXV1UUFqYjNTNnZrX1dFSGw2N1ZNclRoeGMwb2Rham1BM0RDaTNTNThPNUl0R0djYUZidw?oc=5)
+5. [礼县苹果35.71亿元品牌价值背后的产业密码_陇南 - 中国甘肃网](https://news.google.com/rss/articles/CBMia0FVX3lxTFBXQ3dHV3JRU0YtdUhUQ0JuYkoyT1BVVk5jNjM0cGZ1el9YZHRLaXY5NnR0Q0Fqc05OTjRSX2hIWkwyS0xBMUVuX2xtRkZmMklLUWYwNWtuR3pzZjF4MzI3bWJIWUlOaG5teEtZ?oc=5)
 <!-- NEWS:END -->
 
 ## Run locally
