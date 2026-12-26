@@ -1,22 +1,22 @@
-# Google News Daily (2026-12-25)
+# Google News Daily (2026-12-26)
 
-1. [京冀首条跨省域城市轨道交通线路12月26日开通 - 新华网](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHRpWXp6akhUU2NOYkg4LWExTXZkMTBfQ0lRdWRWQ1pHRUxFMlBoVzB3a2pOdFl2SkJZb1VXeFFhbUoyVi1GcDVsWld3b19lTzVobmYxMC03U2xSTG5sUUZXdGtTdmtCR3lFeVNDMkRPT0JIRWlWVnNzeHgwM1NlU2s5ZWYtSlE?oc=5)
-   - 新华网 · 12-25 10:14
-2. [它来啦，2026年度最大满月 - 四川新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvanMtTDdNVnFrZlk0ZnZ6c0pwanFJRHpIMGRudEV3UjdVMUV5OHRLbFdrWVpVRGV2cFVHYlQxbmczSVFMVVB4TFZJZC15U0pqSXh3WU4tUHpqU285cUVvTUdxYw?oc=5)
-   - 四川新闻 · 12-25 10:04
-3. [平陆运河通航百日 货运量超500万吨 - 中国共产党新闻网](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LTkR0clJnd0FrU0VMblpESFNDM3pkbXotcTF0bm1GeGVveUJaQndkRkM1QmJxTzBWaGxsd3JjXzFKSDJ2VVRFaWE1WjdpcnlpR3RJRHFrbDZmaDA1MktmaE9IR3QxRGE5bHc?oc=5)
-   - 中国共产党新闻网 · 12-25 08:45
-4. [【新思想引领新征程】富民产业托起乡村幸福生活 - 人民网](https://news.google.com/rss/articles/CBMickFVX3lxTE1FTGpWTVNXWXBhY1NaZHhwSEdFMExRV0VYOFc0bmJGZlFRTVJCYmFxaVBLS2ZqU1l0cGhjcUwwdXV1UUFqYjNTNnZrX1dFSGw2N1ZNclRoeGMwb2Rham1BM0RDaTNTNThPNUl0R0djYUZidw?oc=5)
-   - 人民网 · 12-25 09:16
-5. [礼县苹果35.71亿元品牌价值背后的产业密码_陇南 - 中国甘肃网](https://news.google.com/rss/articles/CBMia0FVX3lxTFBXQ3dHV3JRU0YtdUhUQ0JuYkoyT1BVVk5jNjM0cGZ1el9YZHRLaXY5NnR0Q0Fqc05OTjRSX2hIWkwyS0xBMUVuX2xtRkZmMklLUWYwNWtuR3pzZjF4MzI3bWJIWUlOaG5teEtZ?oc=5)
-   - 中国甘肃网 · 12-24 14:57
-6. [石谋军同志任黑龙江省委副书记、省政府党组书记 - 新华网](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ1NBd1dTR0daX2xKcGVaR1JGZUtxc3lHaGtQdFpONGhMZ1pUU0E2S1Rjd1JVMTVxQVZqckVRbXQyT0lWMVJKVVplX2R1MVo1SzBpeXpxSF9qRmxtZGRQaEhrSEIwOVVnNVhBMGNNcTFvVW1SUzlSSGdsVmUyVlkwdTNYSQ?oc=5)
-   - 新华网 · 12-25 10:06
-7. [我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务 任务标识向社会公开征集 - 求是](https://news.google.com/rss/articles/CBMifEFVX3lxTFBRSkFDUXFYWE5oeHpLVXplRU1ZajBoam5LZXlNY2hETHo0LU8zV0J0SUVCV1dPeFY2MEF3QVR6U0pHcGNBQ2NOeFJpR0U4c2gzNDJveUpxblVNNWdLclY2LUVhSUlVYTNkZ1VkOU1iQ2RoZ0ZjSjJ0MXVuMXk?oc=5)
-   - 求是 · 12-25 11:17
-8. [元首外交引领中美建设性战略稳定关系新进程（大使随笔·大国外交·2026年度回眸） - 人民日报](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWo1Tm5qQWtUcURESmxrZDY3QkhfWkNBemRFVVVZeXZsWHAyc21ELTB4d2locjB4dVZrVjhKa1pWcmtpTC1fOVZlV2UwbDJhM210d1BQcWkzbzZGVVl1aUJQNmpkLTd1Z1pBRl9JZHZmS2JoMFBZVXFsck9iQXBHcw?oc=5)
-   - 人民日报 · 12-25 09:55
-9. [中央气象台12月25日06时继续发布寒潮蓝色预警 - 中国经济网](https://news.google.com/rss/articles/CBMib0FVX3lxTE5VazhYTmQ2eG8ybkpoaDdOazJMM0JVcnhQek5GZXZPRzktemZsZDdveXFDaTlMZnNYVXZqR2RzSTBIdWFqNnFvbWlUbkR1YndCT09ESTZBeG5EWjlDNHg5WUxJU2FZMThxeUtoVmNZUQ?oc=5)
-   - 中国经济网 · 12-25 07:52
-10. [学习贯彻党的二十届五中全会精神联学联讲活动泰州专场举行 - 江苏省委新闻网](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFhHWmR0cEVUdU1pbUxWOVNSd1lVdVpHY0ItLVBXUHZJTWVhb0NjUm83Vm9NZHY0MHB5NXJyQ1ZOa0pHNXVScURLcDg5VzluRURvVGU0cS1UMXFMVEQ2aHhaajBxQld0ZVdjbml6QkYtM0FfdEtMVm83c2s4ZVNzbGRUS1ZfX3h1?oc=5)
-   - 江苏省委新闻网 · 12-25 08:30
+1. [习近平：中共领导干部要模范贯彻执行民主集中制 - 联合早报](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Dai1xODd2b1lOb1pMMHM5QVpaaVFxT2t5QlJVV25QSXQ0TDhkaW9qYTdscVNpSnRPOHRydUYzMENvdHZLbTRRcUhJVU44eGh2VDRwcjNOT1VZWFlJUDJabUxsSV9URFpJaGpJ?oc=5)
+   - 联合早报 · 12-26 08:48
+2. [时政微观察丨“老百姓的事就是大事” - 央视网](https://news.google.com/rss/articles/CBMieEFVX3lxTFBKaE80VUtDM0JWMlNETlBLdjJEYzhuRFRMZ2YydlAxa0VwcTZCQUJyNExoZk9SbWltYXU4bVZ0WGFEZzNKaW1JYXpiYzlMMjM0Tjd3TmllcGxtTmZCY3hnc0RUVnNmX2oweENsTWZwLWFrUUh4cHlVRA?oc=5)
+   - 央视网 · 12-26 08:00
+3. [【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？ - 中国新闻网](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zbmN1SnYtQzI5MnZ1X192THpfajI0bXpLMGZQTjg1Q2s1VlEya1l5ZmpSWTRfMFdzMG5GWkpKUkV5OTBpTUY5VTVQZEdFUHFTdE04b2FYblV0RnhGeEl2cEdEaS1zN3Fh?oc=5)
+   - 中国新闻网 · 12-25 22:53
+4. [京冀首条跨省域地铁北京地铁 22 号线正式通车，串联北京、河北燕郊 - IT之家](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iNEx3WkwwWEQ3WlhNdVN4MXpjdmJnQ0dPd0dGU1lFWUVNbUlHVW9RdDFhUDN0T2FGUnd2TVo5cnh2M3RfNVR2TDh0c00?oc=5)
+   - IT之家 · 12-26 09:18
+5. [伊朗称在美国封锁下仍允许中国船只通过霍尔木兹海峡 - RFI](https://news.google.com/rss/articles/CBMi_wJBVV95cUxNeWFoNnpXTjgyc0xOcEdjYURMUXhkdkx5VHBGaHlsT2QtM192NmU5d3ljeUZBeTBWMkJMZkZ1cHl6Snd1MWhETEVwV1IwTFVsZ252ZEF2aDJBcDVNa2lVRXBwWkxvUGFBaGhDT3BxTVRUMmRkVTZjVFJaOGgzTWw4UmNTLUxHREYxVVNIOXFrc1h0dDdGQTV0bG5FV0Vvb3I0dzh4aXRqaTR6MkNlalZQVk0tQUc1UXNRblhtQWJfazktQmxRYlFkQXc1VVhoMnl6dlJuZjl2T1N1dVUwallzbU9CeXVYNmZDSTlORkVRRnN2UGRsTjZ6azFtTjItQzc0UTlOMEI5eVVSRW90cmNlb3puLVlrWjFyblFXbjJyNDNaOFlmSU9ZQU55ZmF4c1lNZjBmSjNmbXhVdGVpaTVZeUJNVHk0OTl4OXVPTzZ2M3hsZnVYQmx6b0Q3cUplRlU2RlFheDVyRnI4dUc2ZlE1R2N4aHdUQlNsQTJ2d1pwaw?oc=5)
+   - RFI · 12-26 05:39
+6. [伊朗警告美国：再敢空袭，让你的AI投资“化为灰烬” - 观察者网](https://news.google.com/rss/articles/CBMic0FVX3lxTE5kZUJITDdYeHkwQ1hIenhSMnV5ajJGODBBVm1MOFZJLUJFQ25tTVJTSVg1Z3B3bVA0MHV3LUVMcTIxU1ltVWlQT0M4WGhSWFB2QlRVRXJuclMxb0F0bDFwNGdqZUNpLTladkNnYVBMUmVCVEU?oc=5)
+   - 观察者网 · 12-26 07:49
+7. [时政特稿｜2026：历史坐标上的开局之年 - 人民网](https://news.google.com/rss/articles/CBMickFVX3lxTE5RakQ5c3F6UFNLMGluUkhnNTV0V0czQXd2cWMzM09GYWRHd0d4YTZJeEFDZmpyeFFlbWNVUnVLdUNGaF82Rzl2eG5vbjhWMHRMVWNLTUNucmNjdTBzUnF3NGpGRWJlenVvR1NlZktOQndyQQ?oc=5)
+   - 人民网 · 12-26 09:39
+8. [新华社权威快报丨国宝合璧 子弹库战国帛书《四时令》回归祖国 - 新华网](https://news.google.com/rss/articles/CBMid0FVX3lxTFAwc3dQVVBsRTZROUk2VVpob1pCY3owVnlhMmI0T0tWY1FSM01ZcnRwWkkwQ0hacWsyUW5vR3FXTEtnalNsSXM2UDZGNk5uYWUzYWNHU1BrWkF2TDI4QW5SR0x0VVhZc29jaXVycTNodWtScGhMTmdj?oc=5)
+   - 新华网 · 12-26 10:06
+9. [坚持统筹近中远 一体贯通谋发展 - 求是](https://news.google.com/rss/articles/CBMifEFVX3lxTE12ZS1HY0dSQ2VjRXVFZFhMYjRzSWd2LTgwN3lzRXpWc29vaDh5M0tjTFB1T0Y5aWU0OExxdGRsa3p1TnlNaEZVQjRXUnp4V05qMWhoODVMR0tIbTRvQnFVVm84am5aUjQ4aWRsZFMwejFlMjNXdGQtRnFUSGw?oc=5)
+   - 求是 · 12-26 09:36
+10. [【学习贯彻党的二十届五中全会精神】深入基层宣讲 推动全会精神走深走实 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJV1ZHQzBrc3BiQzRYRzJ2TWFtcmptcWk1Q3VSUG56akIxYnpKSnd5MVVMVEJCMjlUYktybFhaajF2QlljWFViMmJsa3M?oc=5)
+   - 凤凰网 · 12-26 10:13
